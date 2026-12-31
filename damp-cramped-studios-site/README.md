@@ -21,10 +21,38 @@ Vercel settings: Framework Preset **Vite**, Build Command **npm run build**, Out
 ## Creative direction
 
 - Surreal underground cave system with bioluminescence, natural stone, pools, mineral veins, and gemstone formations.
-- Dark slate, charcoal, stone grey, earthy browns, and restrained cyan/teal light. Emerald, sapphire, and amethyst are accent colours, not dominant panels.
+- **Natural rock must dominate the palette.** The site should read as a real, earthy cave first, with gemstones as occasional discoveries. It must not look cybernetic, neon-blue, or like a sci-fi control room.
 - Rugged, angular display lettering paired with clean, readable interface typography.
 - The environment should feel mysterious and atmospheric, but never obscure essential information or navigation.
 - Avoid generic corporate/gaming-template visuals, cyberpunk styling, horror, and childish cartoon styling.
+
+### Colour palette and proportions
+
+Use these colours as the guiding palette. The proportions are approximate visual balance across the whole site, not rigid per-component values.
+
+| Role | Colour | Hex | Approx. share |
+|---|---|---:|---:|
+| Deep cave shadow | Warm near-black | `#111412` | 30% |
+| Main stone | Charcoal slate | `#292B28` | 20% |
+| Rock surfaces | Weathered stone grey | `#55534B` | 16% |
+| Mid-tone stone | Limestone / taupe grey | `#969187` | 10% |
+| Earth | Soil and warm brown | `#76543D` | 10% |
+| Light stone | Aged limestone lettering | `#E8E1D2` | 8% |
+| Moss / emerald | Muted green mineral | `#668C69` | 2% |
+| Amethyst | Muted purple mineral | `#9278A9` | 1.5% |
+| Sapphire | Dusty blue mineral | `#607E9B` | 1% |
+| Bioluminescence | Soft mineral aqua | `#83C8B8` | 1% |
+| Ruby | Muted red mineral | `#9A6258` | 0.5% |
+
+**Palette rules**
+- Grey, charcoal, taupe, limestone, and brown are the primary visible colours. Large walls, backgrounds, cards, borders, and shadows should use these natural tones.
+- Browns should be genuinely present in the cave: soil, damp earth, warm rock strata, timber, and mineral staining. Do not leave the whole environment as blue-grey.
+- Gem colours should appear as small, distinct mineral deposits, crystal clusters, inlays, or restrained interface markers. Emerald, amethyst, sapphire, and ruby should each retain their own recognisable hue rather than being blended into a general cyan wash.
+- Bioluminescent aqua is a lighting effect, not the site's base colour. Use it sparingly for a few glowing crystals, tiny spores, focus states, and selected highlights. Avoid broad cyan gradients, large blue glows, and glowing outlines around every panel.
+- Keep shadows neutral or slightly warm. Avoid navy-blue overlays and excessive teal colour grading.
+- Text should use aged limestone / warm off-white, with warm grey secondary copy. Maintain readable contrast.
+- When adding new art, begin with a neutral grey/brown stone base and introduce gemstone colour only where a mineral or light source justifies it.
+- If a section looks predominantly blue at first glance, it is off-palette and should be corrected.
 
 ## Environment and interaction
 
