@@ -127,3 +127,21 @@ if (hero && !reducedMotion.matches && window.matchMedia('(pointer:fine)').matche
     hero.style.setProperty('--camera-y', '0px');
   });
 }
+
+
+/* Chamber atmosphere: sparse mineral motes drift through the deeper rooms. */
+if (!reducedMotion.matches) {
+  document.querySelectorAll('.cave-chamber').forEach((chamber, chamberIndex) => {
+    const count = chamber.classList.contains('gallery-chamber') ? 13 : 8;
+    for (let i = 0; i < count; i += 1) {
+      const mote = document.createElement('span');
+      mote.className = 'chamber-mote';
+      mote.setAttribute('aria-hidden', 'true');
+      mote.style.left = (7 + ((i * 37 + chamberIndex * 19) % 86)) + '%';
+      mote.style.top = (12 + ((i * 53 + chamberIndex * 23) % 76)) + '%';
+      mote.style.setProperty('--mote-delay', (-i * 1.9 - chamberIndex * 2.7) + 's');
+      mote.style.setProperty('--mote-duration', (15 + (i % 5) * 3) + 's');
+      chamber.append(mote);
+    }
+  });
+}
