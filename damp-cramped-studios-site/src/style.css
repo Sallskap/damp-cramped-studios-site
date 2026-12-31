@@ -556,3 +556,138 @@ footer a:hover{color:#a9b99a}
  .workshop-bear{width:48%;right:1%;bottom:-8px}
  .passage-chamber{min-height:680px}
 }
+
+
+/* =========================================================
+   STONE + GEM FINISH — stronger artwork, carved type, mineral UI
+   ========================================================= */
+
+/* Make the illustrated cave layers read as solid architecture.
+   Keep atmospheric haze separate so it does not wash out the art. */
+.cave-plane{opacity:.97!important}
+.cave-plane-arches,.cave-plane-walls,.cave-plane-ground{opacity:1!important}
+.cave-plane-crystals{opacity:.96!important;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45)) saturate(.88)!important}
+.cave-detail{opacity:.9!important}
+.chamber-architecture img{
+ opacity:.98!important;
+ filter:brightness(.91) saturate(.76) contrast(1.16)!important;
+}
+.workshop-chamber .chamber-architecture img{opacity:.98!important}
+.passage-chamber .chamber-architecture img{
+ opacity:1!important;
+ filter:brightness(.8) saturate(.66) contrast(1.2)!important;
+}
+
+/* The directory is a carved stone tablet inset into the cave wall. */
+.cave-map{
+ isolation:isolate;
+ overflow:hidden;
+ color:#e7dfcf;
+ background:
+  linear-gradient(145deg,rgba(111,103,86,.98),rgba(54,52,44,.99) 48%,rgba(34,34,29,.99));
+ border:2px solid #8d826d;
+ border-radius:5px 9px 4px 8px;
+ box-shadow:0 24px 70px rgba(0,0,0,.72),inset 0 1px rgba(255,255,255,.17),inset 0 0 0 6px rgba(22,22,18,.34);
+}
+.cave-map:before{
+ content:"";position:absolute;inset:8px;z-index:-1;pointer-events:none;
+ border:1px solid rgba(206,193,164,.22);
+ background:
+  linear-gradient(133deg,transparent 0 34%,rgba(16,15,12,.48) 34.15%,transparent 34.6%),
+  linear-gradient(42deg,transparent 0 71%,rgba(16,15,12,.38) 71.15%,transparent 71.55%),
+  radial-gradient(ellipse at 18% 15%,rgba(222,209,177,.12),transparent 44%);
+}
+.cave-map:after{
+ content:"";position:absolute;right:16px;top:13px;width:42px;height:35px;pointer-events:none;
+ border-top:1px solid rgba(210,198,169,.32);
+ border-right:1px solid rgba(210,198,169,.22);
+ clip-path:polygon(0 0,100% 0,100% 100%,87% 100%,87% 14%,0 14%);
+}
+.cave-map .eyebrow{color:#b5a88e}
+.cave-map a{position:relative;border-bottom-color:rgba(209,194,164,.18);color:#e1d8c6}
+.cave-map a:hover{color:#b5d0a0;padding-left:5px}
+
+/* Stone-slab panels: bevelled edges, mineral grain and hairline fractures. */
+.project-card,.upcoming-card,.studio-principles article,.contact-note,.workshop-scene{
+ isolation:isolate;
+}
+.project-card,.upcoming-card,.studio-principles article{
+ overflow:hidden;
+ border-radius:3px 7px 4px 6px;
+ background:
+  linear-gradient(145deg,rgba(104,96,79,.96),rgba(57,55,46,.98) 44%,rgba(34,34,29,.99));
+ border:1px solid rgba(177,164,135,.68);
+ box-shadow:
+  inset 0 1px rgba(255,255,255,.13),
+  inset 0 -5px 12px rgba(0,0,0,.22),
+  0 18px 44px rgba(0,0,0,.42);
+}
+.project-card:after,.upcoming-card:before,.studio-principles article:after{
+ content:"";position:absolute;inset:0;z-index:4;pointer-events:none;opacity:.52;
+ background:
+  linear-gradient(132deg,transparent 0 16%,rgba(13,13,10,.7) 16.08%,transparent 16.32%),
+  linear-gradient(138deg,transparent 0 16.1%,rgba(208,196,166,.26) 16.22%,transparent 16.48%),
+  linear-gradient(42deg,transparent 0 82%,rgba(12,12,10,.58) 82.08%,transparent 82.34%),
+  linear-gradient(43deg,transparent 0 82.1%,rgba(215,202,173,.18) 82.22%,transparent 82.42%);
+}
+.project-info,.project-art,.upcoming-card>* ,.studio-principles article>*{position:relative;z-index:2}
+.project-info{
+ background:linear-gradient(180deg,rgba(76,70,57,.96),rgba(39,38,31,.99))!important;
+ border-top:1px solid rgba(201,187,155,.28);
+}
+.project-info h3,.upcoming-card h4,.studio-principles h3{
+ color:#eee5d3;
+ text-shadow:0 1px 0 #181813,0 2px 0 rgba(0,0,0,.38);
+}
+.project-info p,.upcoming-card p,.studio-principles p{color:#c9c0ae!important}
+.upcoming-card{padding:23px 25px}
+.upcoming-card .number{color:#c0b39b!important}
+.upcoming-card .crystal-icon{color:#b39ac8!important;text-shadow:0 0 12px rgba(179,154,200,.38)}
+.subgame-panel{
+ position:relative;overflow:hidden;
+ border:1px solid rgba(176,158,128,.55)!important;
+ border-left:4px solid #a58baf!important;
+ background:linear-gradient(135deg,rgba(80,69,76,.95),rgba(37,35,32,.98))!important;
+ box-shadow:inset 0 1px rgba(255,255,255,.08),0 8px 20px rgba(0,0,0,.24);
+}
+.subgame-panel:after{
+ content:"";position:absolute;right:0;top:0;width:65px;height:70px;pointer-events:none;
+ background:linear-gradient(135deg,transparent 48%,rgba(204,185,217,.18) 49%,transparent 51%);
+}
+.studio-principles article{padding:28px 26px}
+.studio-principles article span{color:#b8c4a0!important}
+
+/* Display lettering is carved into stone by default. */
+.hero h1,.section-heading h2,.workshop h2,.contact h2{
+ color:#e9e1d0;
+ -webkit-text-stroke:.35px rgba(38,35,28,.8);
+ text-shadow:
+  0 1px 0 #a9a18f,
+  0 3px 0 #6a6559,
+  0 5px 0 #34332c,
+  0 8px 0 #171813,
+  0 16px 28px rgba(0,0,0,.58);
+}
+.hero h1 span{
+ color:#aaa397;
+ background:linear-gradient(180deg,#d0c8b7 0%,#a29d8f 42%,#67675f 100%);
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ filter:drop-shadow(0 4px 0 #282923) drop-shadow(0 9px 12px rgba(0,0,0,.5));
+}
+.section-heading h2 em,.workshop h2 em,.contact h2 em{
+ color:transparent!important;
+ background:linear-gradient(112deg,#d6c7e8 0%,#a88bc6 20%,#e4d8ef 34%,#76618e 48%,#c1acd6 63%,#8e79a4 78%,#e3d5ef 100%);
+ background-size:220% 100%;
+ -webkit-background-clip:text;background-clip:text;
+ -webkit-text-stroke:.25px rgba(43,35,49,.75);
+ filter:drop-shadow(0 2px 0 #352b3c) drop-shadow(0 7px 14px rgba(0,0,0,.42));
+}
+@media(prefers-reduced-motion:no-preference){
+ .section-heading h2 em,.workshop h2 em,.contact h2 em{animation:gem-refraction 13s ease-in-out infinite alternate}
+}
+@keyframes gem-refraction{
+ from{background-position:0% 50%}
+ to{background-position:100% 50%}
+}
+/* The main studio name remains carved lettering rather than glowing tech text. */
+.hero h1 span{background-image:linear-gradient(180deg,#d4ccbc 0%,#aaa397 48%,#68675f 100%)}
