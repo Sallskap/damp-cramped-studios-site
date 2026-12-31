@@ -125,12 +125,14 @@ Damp Cramped Studios is independently operated. The site should be honest that A
 - Four upcoming parent games with their sub-game titles.
 - Workshop and Passage sections.
 - Detailed cave-chamber SVG and a bespoke EyeSpiraling-themed feature illustration have been added.
+- Added a reusable illustrated chamber architecture layer to The Underground, The Gem Galleries, The Workshop, and The Passage. Interior sections now have a vaulted rock roof, irregular side walls, strata, mineral seams, embedded crystals, a stone/earth floor, and dark tunnel depth rather than relying on a flat background.
+- Added chamber-specific framing and warm stone/brown treatments so the interior sections read as connected physical spaces. The Entrance remains the broad arrival cavern; the later sections are distinct rooms within the same cave.
 - Logo blend treatment has been corrected so the supplied mark can retain its intended colours.
 
 ## Remaining launch work
 
 1. Inspect the latest Vercel deployment on desktop and mobile; confirm every new asset loads.
-2. Refine the cave illustration toward more natural, irregular rock formations and add additional mineral detail where useful.
+2. Refine and differentiate the chamber architecture for each section: add unique passage openings, rock ledges, pools, stalagmites, embedded mineral clusters, and more convincing connections between rooms. The current shared chamber illustration establishes the architecture system but still needs individual environmental art.
 3. Replace illustrative game art with approved in-game screenshots, title art, and trailers as they become available.
 4. Add real studio contact details and official social links.
 5. Build dedicated game detail pages as project information is ready.
