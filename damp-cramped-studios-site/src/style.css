@@ -782,3 +782,18 @@ footer a:hover{color:#a9b99a}
 @media(prefers-reduced-motion:reduce){
  .section-heading h2 em,.workshop h2 em,.contact h2 em{animation:none!important}
 }
+
+
+/* Continuous geology: each chamber shares the same descending rock strata. */
+main{position:relative;isolation:isolate;background:linear-gradient(90deg,rgba(7,12,16,.36),transparent 12%,transparent 88%,rgba(7,12,16,.42))}
+main:before,main:after{content:"";position:absolute;top:0;bottom:0;width:clamp(18px,4.2vw,66px);z-index:1;pointer-events:none;opacity:.72}
+main:before{left:0;background:linear-gradient(90deg,#11191e 0%,rgba(49,59,61,.82) 18%,rgba(22,31,35,.45) 55%,transparent 100%);clip-path:polygon(0 0,72% 0,55% 5%,84% 11%,61% 18%,91% 25%,58% 34%,78% 43%,54% 52%,86% 61%,59% 70%,81% 79%,52% 88%,74% 95%,56% 100%,0 100%)}
+main:after{right:0;background:linear-gradient(270deg,#11191e 0%,rgba(49,59,61,.82) 18%,rgba(22,31,35,.45) 55%,transparent 100%);clip-path:polygon(28% 0,100% 0,100% 100%,26% 100%,44% 94%,19% 87%,43% 78%,15% 69%,42% 59%,12% 50%,39% 40%,16% 31%,43% 22%,18% 12%,45% 5%)}
+.cave-chamber{position:relative;isolation:isolate;overflow:hidden}
+.cave-chamber:before{content:"";position:absolute;left:4%;right:4%;top:0;height:76px;pointer-events:none;z-index:1;background:linear-gradient(180deg,rgba(8,13,17,.7),transparent);clip-path:polygon(0 0,100% 0,100% 38%,92% 25%,83% 48%,72% 20%,61% 43%,50% 16%,39% 44%,28% 22%,17% 49%,8% 25%,0 42%)}
+.cave-chamber:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:64px;pointer-events:none;z-index:1;background:linear-gradient(0deg,#0c1419,transparent);clip-path:polygon(0 100%,0 42%,8% 62%,17% 28%,28% 55%,39% 20%,50% 51%,62% 25%,73% 58%,84% 30%,93% 57%,100% 36%,100% 100%)}
+.chamber-architecture{z-index:0}
+.chamber-architecture img{filter:contrast(1.08) saturate(.88)}
+.hero{border-bottom:1px solid rgba(173,184,176,.13)}
+.intro,.gallery,.workshop,.contact{border-top:1px solid rgba(177,185,174,.12)}
+@media(prefers-reduced-motion:reduce){.parallax{transform:none!important}}
