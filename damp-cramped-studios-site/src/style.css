@@ -691,3 +691,94 @@ footer a:hover{color:#a9b99a}
 }
 /* The main studio name remains carved lettering rather than glowing tech text. */
 .hero h1 span{background-image:linear-gradient(180deg,#d4ccbc 0%,#aaa397 48%,#68675f 100%)}
+
+
+/* === FINE DETAIL PASS: stone grain, mineral seams, micro-fractures === */
+.chamber-architecture{
+ background-color:#24231e;
+ background-image:
+  radial-gradient(ellipse at 14% 22%,rgba(172,157,126,.13),transparent 29%),
+  radial-gradient(ellipse at 87% 38%,rgba(106,119,86,.08),transparent 26%),
+  repeating-linear-gradient(166deg,transparent 0 83px,rgba(194,181,153,.035) 84px,transparent 86px 137px);
+}
+.chamber-architecture img{
+ opacity:1!important;
+ filter:brightness(.94) saturate(.8) contrast(1.2)!important;
+ image-rendering:auto;
+}
+.chamber-architecture:before{
+ background:
+  radial-gradient(ellipse at 50% 52%,transparent 25%,rgba(7,8,6,.12) 100%),
+  linear-gradient(90deg,rgba(13,13,10,.48),rgba(17,17,13,.025) 20%,rgba(17,17,13,.02) 80%,rgba(13,13,10,.5)),
+  linear-gradient(180deg,rgba(12,12,9,.16),transparent 22%,rgba(12,12,9,.06) 70%,rgba(9,9,7,.58));
+}
+.cave-chamber{
+ border-color:rgba(163,151,126,.25);
+ box-shadow:inset 0 1px rgba(221,208,180,.08),inset 0 -24px 45px rgba(0,0,0,.18);
+}
+.cave-chamber .section-heading{filter:drop-shadow(0 8px 15px rgba(0,0,0,.25))}
+.cave-chamber .section-heading h2{
+ letter-spacing:-.035em;
+ text-shadow:0 1px 0 #c0b7a4,0 2px 0 #777163,0 4px 0 #454239,0 6px 0 #24241e,0 12px 22px #0009;
+}
+.project-card,.upcoming-card,.studio-principles article{
+ background-image:
+  radial-gradient(ellipse at 12% 0%,rgba(218,207,180,.09),transparent 40%),
+  repeating-linear-gradient(11deg,transparent 0 31px,rgba(10,10,8,.055) 32px,transparent 34px 61px),
+  linear-gradient(145deg,rgba(104,96,79,.96),rgba(57,55,46,.98) 44%,rgba(34,34,29,.99));
+}
+.project-card:after,.upcoming-card:before,.studio-principles article:after{
+ opacity:.7;
+ background:
+  linear-gradient(132deg,transparent 0 16%,rgba(13,13,10,.82) 16.05%,transparent 16.22%),
+  linear-gradient(138deg,transparent 0 16.08%,rgba(218,207,180,.35) 16.2%,transparent 16.36%),
+  linear-gradient(42deg,transparent 0 82%,rgba(12,12,10,.68) 82.05%,transparent 82.22%),
+  linear-gradient(43deg,transparent 0 82.08%,rgba(215,202,173,.24) 82.2%,transparent 82.36%);
+}
+.project-card{border-radius:2px 6px 3px 5px}
+.project-card .project-info{padding:24px 25px 27px}
+.project-card .project-info h3{letter-spacing:.015em}
+.project-card .project-info p{line-height:1.65}
+.project-card .project-art{position:relative;overflow:hidden}
+.project-card .project-art:after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:
+  linear-gradient(135deg,transparent 0 48%,rgba(209,195,161,.13) 48.1%,transparent 48.35%),
+  radial-gradient(ellipse at 50% 50%,transparent 35%,rgba(0,0,0,.24));
+}
+.upcoming-card{border-radius:2px 5px 3px 5px}
+.upcoming-card .number{font-family:inherit;letter-spacing:.12em}
+.studio-principles article{border-radius:3px 5px 2px 6px}
+.contact-note{
+ border-radius:2px 5px 3px 5px;
+ background:
+  linear-gradient(140deg,rgba(104,96,79,.96),rgba(43,41,34,.98));
+ border:1px solid rgba(177,164,135,.62);
+ box-shadow:inset 0 1px rgba(255,255,255,.1),0 12px 30px rgba(0,0,0,.34);
+}
+.workshop-scene{
+ border-radius:3px 8px 4px 7px;
+}
+.hero h1,.section-heading h2,.workshop h2,.contact h2{
+ letter-spacing:-.025em;
+ text-shadow:
+  0 1px 0 #d1c8b6,
+  0 2px 0 #999181,
+  0 3px 0 #6a6559,
+  0 5px 0 #34332c,
+  0 7px 0 #171813,
+  0 13px 25px rgba(0,0,0,.58);
+}
+.hero h1 span{
+ background-image:linear-gradient(180deg,#e2dac9 0%,#b4ad9d 40%,#77766d 72%,#4b4c44 100%);
+ filter:drop-shadow(0 1px 0 #ddd4c1) drop-shadow(0 4px 0 #282923) drop-shadow(0 9px 12px rgba(0,0,0,.5));
+}
+.section-heading h2 em,.workshop h2 em,.contact h2 em{
+ background-image:linear-gradient(108deg,#8d75a2 0%,#d8c8e7 15%,#a98fc0 27%,#eee4f2 35%,#755d8d 49%,#b7a1cd 61%,#e7d9ef 72%,#79638d 88%,#c6b1d8 100%);
+ background-size:260% 100%;
+ text-shadow:0 1px rgba(255,255,255,.15);
+ filter:drop-shadow(0 1px 0 #dfd1eb) drop-shadow(0 3px 0 #45354f) drop-shadow(0 7px 12px rgba(0,0,0,.5));
+}
+@media(prefers-reduced-motion:reduce){
+ .section-heading h2 em,.workshop h2 em,.contact h2 em{animation:none!important}
+}
