@@ -372,7 +372,7 @@ body{background:#111312;color:var(--cream)}
 /* Interior sections now have rock walls, a vaulted roof, mineral seams,
    embedded crystals and a floor. Text sits in the open chamber. */
 .cave-chamber{position:relative;isolation:isolate;overflow:hidden;max-width:none;margin:0;padding-left:clamp(24px,10vw,160px);padding-right:clamp(24px,10vw,160px);border-left:1px solid rgba(153,142,119,.22);border-right:1px solid rgba(153,142,119,.22);background:#211f1a}
-.chamber-architecture{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,#34332d 0%,#282822 24%,#1c1e19 65%,#29251e 100%)}
+.chamber-architecture{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,#34332d 0%,#282822 24%,#1c1e19 65%,#29251e 100%)}
 .chamber-architecture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.52;filter:brightness(.78) saturate(.78) contrast(1.08)}
 .chamber-architecture:before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,rgba(20,20,17,.52),transparent 18%,transparent 82%,rgba(20,20,17,.52)),linear-gradient(180deg,rgba(13,14,12,.2),transparent 25%,transparent 76%,rgba(12,12,10,.58))}
 .chamber-architecture:after{content:"";position:absolute;z-index:2;left:4%;right:4%;top:-42%;height:80%;border:22px solid rgba(112,105,91,.22);border-bottom:0;border-radius:50% 50% 0 0;box-shadow:inset 0 16px 35px rgba(0,0,0,.16),0 10px 24px rgba(0,0,0,.15)}
