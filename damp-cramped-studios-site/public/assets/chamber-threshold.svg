@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 360">
+<defs>
+ <linearGradient id="stone" x2="0.2" y2="1"><stop stop-color="#89816e"/><stop offset=".38" stop-color="#514d41"/><stop offset="1" stop-color="#24251f"/></linearGradient>
+ <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#51402e"/><stop offset="1" stop-color="#171812"/></linearGradient>
+ <radialGradient id="depth"><stop stop-color="#050806"/><stop offset=".65" stop-color="#0c100c"/><stop offset="1" stop-color="#0c100c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="edge"><stop stop-color="#b5a98d" stop-opacity=".5"/><stop offset="1" stop-color="#b5a98d" stop-opacity="0"/></linearGradient>
+</defs>
+<path fill="#11140f" d="M0 0h1600v360H0z"/>
+<path fill="url(#stone)" stroke="#a99e85" stroke-opacity=".48" stroke-width="8" d="M0 0h1600v100l-85 8-42-28-55 45-56-24-50 39-58-22-60 35-55-23-54 33-62-23-56 35-60-24-60 32-56-25-60 31-58-24-62 25-62-20-64 22-60-22-62 25-60-23-65 26-62-20-64 20-62-18-64 20-65-20-60 21-64-18-66 20-62-18-62 18-65-18-65 18-62-16-70 18z"/>
+<path fill="url(#stone)" d="M0 0h230l110 75 40 95-30 92 60 98H0zm1600 0h-230l-110 75-40 95 30 92-60 98h410z"/>
+<path fill="url(#depth)" d="M270 360V210C270 55 480 15 800 15s530 40 530 195v150z"/>
+<path fill="none" stroke="#b1a58b" stroke-opacity=".48" stroke-width="26" d="M210 360V200C210 30 455-12 800-12s590 42 590 212v160"/>
+<path fill="none" stroke="#24251e" stroke-width="13" d="M238 360V205C238 52 470 18 800 18s562 34 562 187v155"/>
+<path fill="none" stroke="#91866f" stroke-opacity=".42" stroke-width="8" d="M325 360V230C325 105 510 72 800 72s475 33 475 158v130"/>
+<path fill="url(#floor)" stroke="#9a896e" stroke-opacity=".38" stroke-width="7" d="M0 360l160-65 95 24 110-42 105 36 110-28 120 39 100-30 110 30 110-39 110 28 105-36 110 42 95-24 160 65z"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke="#c6b99c" stroke-opacity=".38" stroke-width="3"><path d="M25 80l45 12 24-14 34 18 38-8 27 18 33-7M1575 80l-45 12-24-14-34 18-38-8-27 18-33-7M60 245l48-18 30 12 38-24 33 9m1293 21-48-18-30 12-38-24-33 9"/></g>
+ <g stroke="#171812" stroke-width="5"><path d="M175 0l-18 30 16 24-23 30 12 24-20 27M1425 0l18 30-16 24 23 30-12 24 20 27M95 150l22 17-10 25 18 20M1505 150l-22 17 10 25-18 20"/></g>
+ <g stroke="#b2a68c" stroke-opacity=".24" stroke-width="2"><path d="M390 42l32 16 28-6 24 18 40-8M1210 42l-32 16-28-6-24 18-40-8M475 315l30-12 22 8 26-18m544 22-30-12-22 8-26-18"/></g>
+</g>
+<g fill="#292920" stroke="#a99d83" stroke-opacity=".48" stroke-width="4"><path d="M310 0h28l-8 66-20 35-15-42zM480 0h22l-5 48-16 29-12-34zM1110 0h22l-5 48-16 29-12-34zM1280 0h28l15 59-20 42-17-35z"/></g>
+<g fill="#9a8a70" opacity=".38"><circle cx="145" cy="205" r="3"/><circle cx="170" cy="220" r="1.8"/><circle cx="1450" cy="205" r="3"/><circle cx="1425" cy="220" r="1.8"/><circle cx="370" cy="285" r="2"/><circle cx="1230" cy="285" r="2"/></g>
+</svg>
