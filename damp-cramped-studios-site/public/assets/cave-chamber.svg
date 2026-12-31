@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1100" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <radialGradient id="chamber"><stop stop-color="#29494a"/><stop offset=".48" stop-color="#172b31"/><stop offset="1" stop-color="#080f15"/></radialGradient>
+ <linearGradient id="stone" x2=".8" y2="1"><stop stop-color="#667477"/><stop offset=".4" stop-color="#35434a"/><stop offset="1" stop-color="#111b22"/></linearGradient>
+ <linearGradient id="crystal" x2="1" y2="1"><stop stop-color="#d4fff3"/><stop offset=".35" stop-color="#5ce2d2"/><stop offset="1" stop-color="#176b73"/></linearGradient>
+ <filter id="bloom"><feGaussianBlur stdDeviation="26"/></filter>
+</defs>
+<rect width="1800" height="1100" fill="url(#chamber)"/>
+<ellipse cx="900" cy="650" rx="480" ry="330" fill="#5bd8ce" opacity=".16" filter="url(#bloom)"/>
+<path d="M0 0H1800V1100H0Z" fill="#071017" opacity=".2"/>
+<!-- deep cave mouth and receding arches -->
+<path d="M130 1100V510Q180 190 510 140Q900 -30 1280 145Q1610 260 1670 570V1100Z" fill="#0a141b" stroke="#26363c" stroke-width="44"/>
+<path d="M280 1100V560Q330 300 590 235Q900 95 1190 240Q1470 360 1520 610V1100Z" fill="#13262c"/>
+<path d="M430 1100V630Q490 390 690 335Q900 240 1110 335Q1320 430 1370 650V1100Z" fill="#1b3438"/>
+<path d="M560 1100V690Q610 470 760 420Q900 365 1040 420Q1190 480 1240 700V1100Z" fill="#254347" opacity=".65"/>
+<!-- broken roof and stalactites -->
+<path d="M0 0H1800V150L1720 235 1660 120 1600 290 1530 150 1460 330 1390 170 1320 300 1260 85 1190 260 1120 110 1050 310 980 140 900 330 830 135 760 280 690 110 620 300 550 135 480 270 410 100 340 300 270 120 200 270 130 130 70 250 0 160Z" fill="url(#stone)"/>
+<g fill="#26343a" stroke="#82918e" stroke-opacity=".2" stroke-width="5">
+<path d="M0 0H260L320 170 275 145 250 330 205 170 160 285 110 145 65 250Z"/>
+<path d="M1540 0H1800V410L1730 290 1680 430 1620 250 1570 390 1520 180Z"/>
+<path d="M430 0L520 0 560 210 510 160 480 315 450 180Z"/>
+<path d="M1160 0L1240 0 1270 210 1220 155 1190 300 1160 170Z"/>
+</g>
+<!-- wall strata -->
+<g fill="none" stroke="#9aaba4" stroke-opacity=".18" stroke-width="6">
+<path d="M30 360L180 430 120 590 270 680 190 850 310 970"/>
+<path d="M1770 330L1620 420 1690 590 1530 690 1610 860 1490 990"/>
+<path d="M80 760L230 810 170 960 310 1040"/>
+<path d="M1720 760L1570 820 1630 970 1490 1040"/>
+</g>
+<!-- crystal beds and their light -->
+<g fill="#4be0d1" opacity=".35" filter="url(#bloom)">
+<path d="M300 850L410 510 530 850Z"/><path d="M1280 850L1410 490 1550 850Z"/><path d="M700 960L820 690 960 960Z"/>
+</g>
+<g fill="url(#crystal)" stroke="#c0fff1" stroke-opacity=".55" stroke-width="4">
+<path d="M300 890L400 560 500 890Z"/><path d="M400 890L475 660 555 890Z"/><path d="M1280 900L1400 520 1510 900Z"/><path d="M1400 900L1480 650 1560 900Z"/>
+<path d="M680 990L780 740 875 990Z"/><path d="M790 990L870 680 960 990Z"/><path d="M900 990L980 770 1060 990Z"/>
+</g>
+<g fill="none" stroke="#e0fff7" stroke-width="4" stroke-opacity=".65"><path d="M400 560V890M1400 520V900M870 680V990"/></g>
+<!-- lower shelf, pool and reflected light -->
+<path d="M0 900Q240 790 440 910Q650 1020 900 910Q1150 800 1390 910Q1600 1010 1800 880V1100H0Z" fill="#101a20"/>
+<path d="M260 1000Q510 880 740 980Q930 1060 1150 970Q1370 870 1580 1000Q1360 1090 900 1085Q450 1090 260 1000Z" fill="#17434a" opacity=".8" stroke="#70d9ce" stroke-opacity=".35" stroke-width="5"/>
+<g fill="none" stroke="#8be8df" stroke-opacity=".35" stroke-width="3"><path d="M470 1010Q900 940 1330 1010"/><path d="M650 1040Q900 995 1150 1040"/><path d="M790 980Q900 960 1010 980"/></g>
+<!-- foreground rocks -->
+<g fill="#202c32" stroke="#637174" stroke-opacity=".3" stroke-width="5">
+<path d="M0 1010L120 850 250 910 350 1100H0Z"/><path d="M1800 1010L1680 850 1550 920 1450 1100H1800Z"/>
+<path d="M220 1100L370 960 520 1030 580 1100Z"/><path d="M1580 1100L1430 960 1280 1030 1220 1100Z"/>
+</g>
+<g fill="#b4fff0" opacity=".8"><circle cx="550" cy="440" r="4"/><circle cx="1240" cy="470" r="3"/><circle cx="670" cy="580" r="2"/><circle cx="1100" cy="390" r="3"/><circle cx="980" cy="610" r="2"/><circle cx="350" cy="610" r="3"/><circle cx="1460" cy="580" r="3"/></g>
+</svg>
