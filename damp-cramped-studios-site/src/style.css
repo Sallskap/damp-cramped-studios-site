@@ -60,3 +60,8 @@ footer{background:#080f14;border-top-color:rgba(152,190,184,.2)}
 @media(max-width:850px){.hero{min-height:820px}.hero-backdrop{background-position:55% center}.mascot-plaque{background:rgba(9,18,23,.9)}}
 @media(max-width:560px){.hero{min-height:790px;padding-top:132px}.hero-backdrop{background-position:55% center}.hero-rock{width:25%;opacity:.68}.mascot-plaque{bottom:76px;width:142px}.hero-content{position:relative;z-index:2}}
 @media(prefers-reduced-motion:reduce){.cave-mote,.eye-orbit{animation:none!important}}
+
+/* Parallax uses the independent translate property so it never erases rotations. */
+.parallax{translate:0 var(--parallax-y,0)}
+.mascot-plaque.parallax{transform:rotate(2deg)}
+@media(prefers-reduced-motion:reduce){.parallax{translate:none!important}}
