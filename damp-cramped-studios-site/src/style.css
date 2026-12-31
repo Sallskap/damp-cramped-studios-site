@@ -997,3 +997,35 @@ footer,footer a,.button,.card-link{
 .brand .word-studios{font-size:13px;letter-spacing:.2em}
 .hero h1 .word-studios{font-size:.72em;letter-spacing:.07em}
 .footer-brand .word-studios{font-size:inherit;letter-spacing:.1em}
+
+
+/* Living chamber atmosphere: slow, restrained motes and mineral light. */
+.cave-chamber{--chamber-glow:rgba(146,169,135,.13)}
+.gallery-chamber{--chamber-glow:rgba(159,125,198,.16)}
+.workshop-chamber{--chamber-glow:rgba(192,145,93,.13)}
+.passage-chamber{--chamber-glow:rgba(111,155,143,.12)}
+.cave-chamber>.chamber-mote{
+  position:absolute;z-index:2;width:3px;height:3px;border-radius:50%;
+  pointer-events:none;background:rgba(213,220,183,.8);
+  box-shadow:0 0 7px 2px var(--chamber-glow),0 0 16px var(--chamber-glow);
+  opacity:0;animation:chamber-drift var(--mote-duration,18s) ease-in-out var(--mote-delay,0s) infinite;
+}
+.gallery-chamber>.chamber-mote{background:rgba(215,190,239,.82)}
+.workshop-chamber>.chamber-mote{background:rgba(224,190,143,.78)}
+.passage-chamber>.chamber-mote{background:rgba(171,205,177,.78)}
+@keyframes chamber-drift{
+  0%{opacity:0;transform:translate3d(0,12px,0) scale(.7)}
+  18%{opacity:.58}
+  52%{opacity:.32;transform:translate3d(15px,-24px,0) scale(1)}
+  82%{opacity:.5}
+  100%{opacity:0;transform:translate3d(-8px,-48px,0) scale(.65)}
+}
+.cave-chamber .chamber-architecture:after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 44%,var(--chamber-glow),transparent 56%);
+  opacity:.65;mix-blend-mode:screen;
+}
+@media(prefers-reduced-motion:reduce){
+  .cave-chamber>.chamber-mote{display:none!important;animation:none!important}
+  .cave-chamber .chamber-architecture:after{opacity:.35}
+}
