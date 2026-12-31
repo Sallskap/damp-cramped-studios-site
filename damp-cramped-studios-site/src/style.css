@@ -976,3 +976,24 @@ footer,footer a,.button,.card-link{
   font-family:var(--gem-display-font);
   font-weight:400;
 }
+
+
+/* The studio name is intentionally carved from three different materials. */
+.brand .word-damp,.hero h1 .word-damp,.footer-brand .word-damp{
+  font-family:var(--gem-display-font);
+  font-weight:400;
+  letter-spacing:0;
+}
+.brand .word-cramped,.hero h1 .word-cramped,.footer-brand .word-cramped{
+  font-family:var(--stone-display-font);
+  font-weight:400;
+  letter-spacing:0;
+}
+.brand .word-studios,.hero h1 .word-studios,.footer-brand .word-studios{
+  font-family:var(--body-font);
+  font-weight:400;
+  letter-spacing:.08em;
+}
+.brand .word-studios{font-size:13px;letter-spacing:.2em}
+.hero h1 .word-studios{font-size:.72em;letter-spacing:.07em}
+.footer-brand .word-studios{font-size:inherit;letter-spacing:.1em}
