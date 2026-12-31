@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1200" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="rock" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#687579"/><stop offset=".22" stop-color="#39484d"/><stop offset=".62" stop-color="#1b2a30"/><stop offset="1" stop-color="#091319"/></linearGradient>
+ <linearGradient id="inner" x2="0" y2="1"><stop stop-color="#263c42"/><stop offset=".55" stop-color="#13252c"/><stop offset="1" stop-color="#071117"/></linearGradient>
+ <linearGradient id="crystal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9fff3"/><stop offset=".3" stop-color="#72d9cd"/><stop offset="1" stop-color="#15556a"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#5be3d1" stop-opacity=".42"/><stop offset="1" stop-color="#5be3d1" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="32"/></filter>
+</defs>
+<!-- distant chamber -->
+<path d="M0 0H1920V1200H0Z" fill="#071117"/>
+<path d="M0 0H1920V350C1740 250 1640 365 1510 310S1280 210 1150 330 920 245 790 330 520 235 390 350 140 260 0 390Z" fill="url(#rock)"/>
+<path d="M0 0H1920V230C1760 330 1650 160 1510 260S1270 350 1130 220 920 345 770 210 510 330 370 205 140 330 0 210Z" fill="#17272e" opacity=".88"/>
+<path d="M0 1200V750C160 610 310 690 440 625S700 550 840 650 1100 530 1260 650 1520 540 1680 650 1840 650 1920 700V1200Z" fill="url(#inner)"/>
+<!-- irregular ceiling teeth -->
+<g stroke="#0a151b" stroke-width="18" stroke-linejoin="round">
+<path fill="#45545a" d="M0 0H220L265 160 220 245 180 180 145 315 100 205 55 270 0 205Z"/>
+<path fill="#35464c" d="M260 0H470L500 125 450 220 405 160 370 280 330 190 290 245Z"/>
+<path fill="#526166" d="M650 0H835L875 170 830 250 790 190 745 305 700 180 670 235Z"/>
+<path fill="#3d4c52" d="M1030 0H1220L1260 150 1215 250 1175 185 1135 300 1090 190 1050 245Z"/>
+<path fill="#4a595e" d="M1430 0H1610L1655 160 1610 255 1570 180 1530 300 1490 185 1450 245Z"/>
+<path fill="#35454b" d="M1700 0H1920V300L1870 235 1830 320 1790 195 1750 260Z"/>
+</g>
+<!-- wall shoulders -->
+<path d="M0 300Q130 390 185 520L145 670 250 790 165 940 250 1200H0Z" fill="#26373e" stroke="#0a141a" stroke-width="26"/>
+<path d="M1920 280Q1790 390 1735 520L1775 670 1670 790 1755 940 1670 1200H1920Z" fill="#26373e" stroke="#0a141a" stroke-width="26"/>
+<!-- rock strata and fractures -->
+<g fill="none" stroke-linecap="round">
+<g stroke="#9aa7a0" stroke-opacity=".22" stroke-width="8"><path d="M20 430Q120 470 90 560T185 700"/><path d="M30 780Q140 730 165 850T245 1010"/><path d="M1890 400Q1790 450 1825 555T1730 720"/><path d="M1880 780Q1760 730 1750 860T1660 1020"/></g>
+<g stroke="#0b151b" stroke-opacity=".8" stroke-width="13"><path d="M55 580l70 45-35 90 80 55"/><path d="M1855 580l-70 45 35 90-80 55"/><path d="M210 920l95-35 48 62"/><path d="M1710 920l-95-35-48 62"/></g>
+</g>
+<!-- crystal glow pools -->
+<ellipse cx="390" cy="850" rx="280" ry="200" fill="url(#glow)" filter="url(#blur)"/>
+<ellipse cx="1510" cy="825" rx="300" ry="210" fill="url(#glow)" filter="url(#blur)"/>
+<!-- crystal clusters -->
+<g stroke="#b5fff0" stroke-opacity=".62" stroke-width="5" stroke-linejoin="round">
+<path d="M245 1015L290 760 345 870 390 625 465 1015Z" fill="url(#crystal)"/><path d="M290 760L345 870 390 625 380 940Z" fill="#c7fff3" opacity=".48"/><path d="M430 1020L500 875 545 935 590 785 660 1020Z" fill="#287f83"/><path d="M1280 1015L1350 745 1405 850 1470 590 1555 1015Z" fill="url(#crystal)"/><path d="M1350 745L1405 850 1470 590 1450 930Z" fill="#d2fff5" opacity=".5"/><path d="M1510 1020L1570 855 1620 925 1680 750 1750 1020Z" fill="#287f83"/>
+</g>
+<!-- floor and reflective underground pool -->
+<path d="M0 1000Q160 930 330 985L490 930 650 1000 820 935 1000 1005 1170 930 1350 995 1510 920 1690 990 1920 930V1200H0Z" fill="#18282e" stroke="#080f14" stroke-width="28"/>
+<path d="M0 1070Q260 995 500 1060T960 1050T1450 1060T1920 1020V1200H0Z" fill="#0b242b" opacity=".9"/>
+<g fill="none" stroke="#71d8ca" stroke-opacity=".28" stroke-width="5"><path d="M160 1080Q400 1030 650 1080T1120 1070T1700 1060"/><path d="M430 1140Q760 1100 1030 1130T1560 1120"/></g>
+<!-- mineral flecks -->
+<g fill="#a4fff0"><circle cx="320" cy="600" r="3"/><circle cx="710" cy="470" r="2"/><circle cx="1020" cy="610" r="3"/><circle cx="1420" cy="440" r="2"/><circle cx="1620" cy="650" r="3"/></g>
+</svg>
