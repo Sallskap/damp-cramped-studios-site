@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+<defs>
+ <linearGradient id="rock" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#777267"/><stop offset=".42" stop-color="#4b4941"/><stop offset="1" stop-color="#242722"/></linearGradient>
+ <linearGradient id="earth" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#77563d"/><stop offset="1" stop-color="#30271f"/></linearGradient>
+ <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a29a88"/><stop offset="1" stop-color="#4a4941"/></linearGradient>
+ <radialGradient id="opening"><stop stop-color="#272922" stop-opacity=".08"/><stop offset="1" stop-color="#080a08" stop-opacity=".7"/></radialGradient>
+</defs>
+<!-- heavy cave roof and irregular arch -->
+<path d="M0 0H1600V170L1535 194 1490 152 1440 222 1374 180 1324 235 1258 188 1196 247 1124 198 1068 258 1000 210 940 258 878 210 816 262 750 205 685 248 624 198 556 240 490 185 420 231 352 178 290 235 226 182 164 225 100 168 45 218 0 190Z" fill="url(#rock)" stroke="#918978" stroke-opacity=".42" stroke-width="8"/>
+<path d="M0 0H1600V70L1500 92 1410 58 1320 100 1210 64 1115 106 1010 62 900 110 790 65 690 106 580 60 480 100 370 54 260 100 150 52 70 92 0 65Z" fill="#a39b89" fill-opacity=".12"/>
+<!-- side walls form an actual chamber perimeter -->
+<path d="M0 130 105 175 142 292 118 400 160 518 120 646 177 760 130 900H0Z" fill="url(#rock)" stroke="#8b8373" stroke-opacity=".5" stroke-width="7"/>
+<path d="M1600 120 1490 180 1460 292 1492 414 1440 536 1485 652 1422 770 1470 900H1600Z" fill="url(#rock)" stroke="#8b8373" stroke-opacity=".5" stroke-width="7"/>
+<path d="M0 900 140 770 275 812 390 785 510 850 650 816 800 862 940 820 1080 854 1220 800 1360 830 1470 750 1600 900Z" fill="url(#earth)" stroke="#8d806d" stroke-opacity=".5" stroke-width="8"/>
+<path d="M0 845 170 790 300 834 430 805 560 862 700 830 830 876 980 834 1110 870 1260 820 1410 850 1600 785" stroke="#a99b82" stroke-opacity=".28" stroke-width="5"/>
+<!-- ledges and rock strata -->
+<g stroke="#b0a58f" stroke-opacity=".23" stroke-width="5">
+ <path d="m0 300 88 42 48-12 42 25M0 520l100-35 62 20M0 690l105-45 55 30"/>
+ <path d="m1600 280-94 45-54-18-48 31m196 190-102-35-58 22m160 205-112-42-52 28"/>
+</g>
+<g fill="#272922" stroke="#9a917f" stroke-opacity=".48" stroke-width="5">
+ <path d="m90 0 44 0 8 130-25 74-22-70Z"/><path d="m260 0 42 0-8 105-20 54-24-60Z"/><path d="m520 0 48 0 0 125-28 58-22-70Z"/>
+ <path d="m1050 0 42 0-6 105-20 55-22-66Z"/><path d="m1320 0 52 0-10 130-24 52-25-70Z"/><path d="m1500 0 42 0-4 120-22 62-25-65Z"/>
+</g>
+<!-- mineral seams -->
+<g stroke-linecap="round" fill="none">
+ <path d="m75 480 42-30 20 12 34-55" stroke="#78966f" stroke-width="8" stroke-opacity=".55"/>
+ <path d="m1500 500-45-28-22 18-35-44" stroke="#9a7aa8" stroke-width="8" stroke-opacity=".55"/>
+ <path d="m240 850 25-25 18 8 26-35m100 58 24-20 16 5" stroke="#8d654a" stroke-width="9" stroke-opacity=".6"/>
+</g>
+<!-- crystals are embedded into the walls, not floating UI shapes -->
+<g stroke="#9eb39a" stroke-opacity=".75" stroke-width="4">
+ <path d="m115 610 36-115 34 115-34 20Z" fill="#668c69" fill-opacity=".28"/>
+ <path d="m1440 610 28-95 30 95-29 18Z" fill="#9278a9" fill-opacity=".26" stroke="#b39ac4"/>
+ <path d="m1360 830 32-105 35 105-34 20Z" fill="#607e9b" fill-opacity=".3" stroke="#829ab3"/>
+</g>
+<!-- depth opening / tunnel mouth -->
+<path d="M310 900V470C310 250 470 112 800 112S1290 250 1290 470V900Z" fill="url(#opening)" opacity=".34"/>
+<path d="M250 900V465C250 210 460 70 800 70S1350 210 1350 465V900" stroke="#c0b49d" stroke-opacity=".18" stroke-width="22"/>
+</svg>
