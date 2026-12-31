@@ -853,3 +853,59 @@ main:after{right:0;background:linear-gradient(270deg,#11191e 0%,rgba(49,59,61,.8
 @media(max-width:700px){
  .hero h1,.section-heading h2,.workshop h2,.contact h2{letter-spacing:-.04em}
 }
+
+
+/* === TWO MATERIALS, TWO DISPLAY FONTS ===
+   Piedra is reserved for carved stone surfaces.
+   Rubik Gemstones is reserved for crystalline / gemstone surfaces. */
+:root{
+  --stone-display-font:'Piedra','Barlow Condensed',serif;
+  --gem-display-font:'Rubik Gemstones','Barlow Condensed',serif;
+}
+
+/* Reusable modal typography hooks for stone and gemstone dialogs. */
+.stone-modal,
+.modal--stone,
+.cave-map{
+  font-family:var(--stone-display-font);
+}
+.stone-modal h1,.stone-modal h2,.stone-modal h3,
+.modal--stone h1,.modal--stone h2,.modal--stone h3,
+.cave-map .eyebrow{
+  font-family:var(--stone-display-font);
+  font-weight:400;
+  letter-spacing:.025em;
+}
+.gem-modal,
+.gemstone-modal,
+.modal--gemstone{
+  font-family:var(--gem-display-font);
+}
+.gem-modal h1,.gem-modal h2,.gem-modal h3,
+.gemstone-modal h1,.gemstone-modal h2,.gemstone-modal h3,
+.modal--gemstone h1,.modal--gemstone h2,.modal--gemstone h3{
+  font-family:var(--gem-display-font);
+  font-weight:400;
+  letter-spacing:.015em;
+}
+
+/* Apply the stone voice to existing carved panels without changing body copy. */
+.cave-map .eyebrow{font-size:13px;letter-spacing:.12em}
+.project-info h3,.upcoming-card h4,.studio-principles h3{
+  font-family:var(--stone-display-font);
+  font-weight:400;
+  letter-spacing:.015em;
+}
+.subgame-panel .subgame-kicker,
+.group-label h3,.coming-label{
+  font-family:var(--gem-display-font);
+  font-weight:400;
+  letter-spacing:.08em;
+}
+
+/* The highlighted words are crystalline, while the main headings stay stone. */
+.section-heading h2 em,.workshop h2 em,.contact h2 em{
+  font-family:var(--gem-display-font);
+  font-weight:400;
+  letter-spacing:-.015em;
+}
