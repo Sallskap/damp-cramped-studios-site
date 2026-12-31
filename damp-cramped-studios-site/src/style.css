@@ -819,3 +819,37 @@ main:after{right:0;background:linear-gradient(270deg,#11191e 0%,rgba(49,59,61,.8
  .cave-threshold img{width:160%;max-width:none;margin-left:-30%}
 }
 @media(prefers-reduced-motion:reduce){.cave-threshold img{transform:none!important}}
+
+/* Engraved stone typography: Rye display lettering with fine mineral fractures. */
+:root{--engrave-shadow:#171812}
+.hero h1,.section-heading h2,.workshop h2,.contact h2,.project-info h3,.upcoming-card h4{
+ font-family:'Rye','Barlow Condensed',serif;
+ font-weight:400;
+ letter-spacing:-.025em;
+}
+.hero h1,.section-heading h2,.workshop h2,.contact h2{
+ color:transparent;
+ background-color:transparent;
+ background-image:
+  linear-gradient(132deg,transparent 0 18.2%,rgba(24,22,17,.94) 18.35%,rgba(24,22,17,.94) 18.55%,rgba(232,222,199,.72) 18.7%,transparent 18.95%),
+  linear-gradient(72deg,transparent 0 57.1%,rgba(19,19,15,.88) 57.25%,rgba(19,19,15,.88) 57.42%,rgba(225,215,193,.62) 57.58%,transparent 57.8%),
+  linear-gradient(154deg,transparent 0 73.4%,rgba(20,19,15,.8) 73.55%,rgba(20,19,15,.8) 73.7%,rgba(225,214,190,.55) 73.85%,transparent 74.05%),
+  linear-gradient(180deg,#e1dac9 0%,#b9b09d 43%,#777568 78%,#4b4c43 100%);
+ background-size:100% 100%;
+ -webkit-background-clip:text;background-clip:text;
+ -webkit-text-fill-color:transparent;
+ filter:drop-shadow(0 1px 0 #d5cbb5) drop-shadow(0 3px 0 #696354) drop-shadow(0 6px 0 #292921) drop-shadow(0 12px 20px rgba(0,0,0,.65));
+}
+.hero h1 span{
+ font-family:'Rye','Barlow Condensed',serif;
+ background-image:linear-gradient(180deg,#e5ddca 0%,#b9b09e 46%,#66675e 100%);
+}
+.section-heading h2 em,.workshop h2 em,.contact h2 em{
+ font-family:'Rye','Barlow Condensed',serif;
+}
+.project-info h3,.upcoming-card h4{
+ text-shadow:0 1px 0 rgba(221,211,188,.45),0 3px 0 rgba(20,20,16,.9),0 7px 13px rgba(0,0,0,.4);
+}
+@media(max-width:700px){
+ .hero h1,.section-heading h2,.workshop h2,.contact h2{letter-spacing:-.04em}
+}
