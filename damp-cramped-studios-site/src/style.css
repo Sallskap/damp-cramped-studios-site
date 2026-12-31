@@ -11,3 +11,52 @@
 .subgame-panel p{font-size:11px;margin:0;color:#9eadaa}
 .project-card{overflow:hidden}
 @media(max-width:560px){.subgame-panel h4 span{display:block;margin-top:4px}}
+
+
+/* === CAVE ENVIRONMENT PASS === */
+:root{--abyss:#080f14;--slate:#202d35;--stone:#46535a;--cyan:#72e3d7;--green:#70c4a6;--cream:#eee9dd}
+body{background:#080f14}
+main{position:relative;isolation:isolate}
+main:before{content:"";position:absolute;z-index:-2;inset:0;background:radial-gradient(ellipse at 50% 25%,rgba(47,91,91,.18),transparent 42%),linear-gradient(180deg,#0a1218,#101b20 45%,#081116)}
+.topbar{background:rgba(7,14,19,.76);border-bottom-color:rgba(152,190,184,.2);box-shadow:0 8px 32px #0004}
+.brand img{border-radius:0;filter:drop-shadow(0 0 12px #65d8ca38)}
+.hero{min-height:860px;height:100svh;max-height:1120px;padding-top:145px}
+.hero:before{background:linear-gradient(90deg,rgba(5,11,16,.72),rgba(5,11,16,.12) 70%),linear-gradient(180deg,rgba(5,11,16,.08),rgba(5,11,16,.1) 62%,#0a1218 100%)}
+.hero:after{background:linear-gradient(0deg,rgba(4,10,14,.7),transparent 32%),radial-gradient(ellipse at 52% 50%,transparent 15%,rgba(4,10,14,.24) 85%)}
+.hero-backdrop{inset:-3% -2% 0;background-image:linear-gradient(90deg,rgba(5,11,16,.48),transparent 66%),url('/assets/cave-chamber.svg');background-size:cover;background-position:center 48%;opacity:.96;filter:saturate(.9) contrast(1.06)}
+.hero-rock{top:-3%;height:108%;width:19%;opacity:.88;filter:drop-shadow(0 0 30px #000b);background:linear-gradient(145deg,#536064 0%,#26343a 28%,#10191f 74%);border:1px solid #89938b22}
+.rock-left{left:-11%;clip-path:polygon(0 0,100% 0,79% 12%,100% 25%,75% 39%,95% 55%,70% 72%,100% 100%,0 100%)}
+.rock-right{right:-12%;width:21%;clip-path:polygon(20% 0,100% 0,100% 100%,0 100%,28% 78%,5% 58%,32% 42%,0 25%)}
+.hero-content{max-width:650px;padding:25px 0;text-shadow:0 3px 20px #000b}
+.hero h1{font-size:clamp(68px,9.5vw,126px);color:#e7e4d9;text-shadow:0 3px 0 #344248,0 8px 0 #10191f,0 18px 36px #000b}
+.hero h1 span{color:#8e9b9c}
+.hero-copy{color:#d2d8d0;text-shadow:0 2px 10px #000}
+.mascot-plaque{right:clamp(24px,8vw,125px);bottom:13%;width:clamp(190px,22vw,300px);padding:10px;background:rgba(12,22,27,.82);border:1px solid rgba(166,194,185,.5);box-shadow:0 18px 70px #000b,0 0 34px #4dd5c51c;backdrop-filter:blur(5px)}
+.mascot-plaque img{background:transparent}
+.descend{z-index:3;text-shadow:0 2px 8px #000}
+.section-shell{position:relative}
+.intro{background:linear-gradient(115deg,rgba(37,57,62,.7),rgba(13,24,29,.36) 65%,transparent);border-top:1px solid rgba(130,173,164,.24);border-bottom:1px solid rgba(130,173,164,.18)}
+.intro:before,.gallery:before,.contact:before{content:"";position:absolute;pointer-events:none;inset:22px 0 auto;height:1px;background:linear-gradient(90deg,transparent,#8ac8bd55,transparent)}
+.section-heading h2,.workshop h2,.contact h2{text-shadow:0 3px 0 #26363a,0 12px 28px #0008}
+.gallery{background:radial-gradient(ellipse at 50% 28%,rgba(41,78,78,.16),transparent 55%)}
+.project-card{background:linear-gradient(145deg,rgba(40,56,61,.96),rgba(13,22,28,.98));border-color:#65777a;box-shadow:0 22px 60px #0006}
+.project-art{background-image:linear-gradient(rgba(7,15,19,.18),rgba(7,15,19,.25)),url('/assets/cave-chamber.svg');background-size:cover;background-position:center 58%}
+.eye-art{background-image:radial-gradient(ellipse at center,rgba(43,83,88,.72),rgba(8,16,21,.82)),url('/assets/cave-chamber.svg')}
+.eye-orbit{border-color:#8ce9dc;box-shadow:0 0 42px #52d3cf88,inset 0 0 35px #52d3cf44}
+.eye-core{background:radial-gradient(circle at 35% 30%,#e4fff2,#5fc9bd 40%,#172c35 72%);box-shadow:0 0 32px #74e8df}
+.upcoming-card{background:linear-gradient(115deg,rgba(39,57,62,.9),rgba(14,24,29,.95));border-color:rgba(149,177,169,.2)}
+.upcoming-card:hover{border-color:#72d7cb;box-shadow:0 8px 30px #4ad9ce12}
+.workshop-scene{background-image:linear-gradient(90deg,rgba(8,17,22,.94),rgba(18,36,39,.72)),url('/assets/cave-chamber.svg');background-size:cover;background-position:center 66%;border-color:#607579;box-shadow:0 25px 70px #0005}
+.workshop-scene:before{background:linear-gradient(135deg,transparent 30%,rgba(112,224,210,.1),transparent 70%),repeating-linear-gradient(130deg,transparent 0 90px,#b4d6d311 91px 93px,transparent 94px 160px)}
+.workshop-light{opacity:.2;filter:blur(90px)}
+.contact{background:radial-gradient(ellipse at center,rgba(38,76,77,.24),transparent 65%)}
+footer{background:#080f14;border-top-color:rgba(152,190,184,.2)}
+/* Mineral glints and gentle living cave details */
+.hero:after{pointer-events:none}
+.cave-mote{position:absolute;z-index:1;width:3px;height:3px;border-radius:50%;background:#a7fff0;box-shadow:0 0 12px 3px #5de0d3;opacity:.6;pointer-events:none;animation:mote-drift var(--duration,12s) ease-in-out infinite alternate}
+@keyframes mote-drift{from{transform:translate3d(0,18px,0);opacity:.15}to{transform:translate3d(12px,-38px,0);opacity:.8}}
+@keyframes crystal-breathe{0%,100%{filter:drop-shadow(0 0 9px #54d8ce44)}50%{filter:drop-shadow(0 0 19px #54d8ce99)}}
+.eye-orbit{animation:crystal-breathe 5s ease-in-out infinite}
+@media(max-width:850px){.hero{min-height:820px}.hero-backdrop{background-position:55% center}.mascot-plaque{background:rgba(9,18,23,.9)}}
+@media(max-width:560px){.hero{min-height:790px;padding-top:132px}.hero-backdrop{background-position:55% center}.hero-rock{width:25%;opacity:.68}.mascot-plaque{bottom:76px;width:142px}.hero-content{position:relative;z-index:2}}
+@media(prefers-reduced-motion:reduce){.cave-mote,.eye-orbit{animation:none!important}}
