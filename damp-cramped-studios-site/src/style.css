@@ -947,3 +947,32 @@ main:after{right:0;background:linear-gradient(270deg,#11191e 0%,rgba(49,59,61,.8
 .project-info .subgame-panel{
   line-height:1.5;
 }
+
+
+/* Studio-wide typography: Metamorphous for general copy, Piedra for stone titles. */
+:root{
+  --body-font:'Metamorphous',serif;
+}
+body,button,input,textarea,select{
+  font-family:var(--body-font);
+}
+p,li,label,small,figcaption,blockquote,
+.main-nav a,.compass-button,.menu-toggle,
+footer,footer a,.button,.card-link{
+  font-family:var(--body-font);
+}
+.hero h1,.section-heading h2,.workshop h2,.contact h2,
+.project-info h3,.upcoming-card h4,.studio-principles h3,
+.cave-map .eyebrow,.stone-modal h1,.stone-modal h2,.stone-modal h3,
+.modal--stone h1,.modal--stone h2,.modal--stone h3{
+  font-family:var(--stone-display-font);
+  font-weight:400;
+}
+.section-heading h2 em,.workshop h2 em,.contact h2 em,
+.gem-modal h1,.gem-modal h2,.gem-modal h3,
+.gemstone-modal h1,.gemstone-modal h2,.gemstone-modal h3,
+.modal--gemstone h1,.modal--gemstone h2,.modal--gemstone h3,
+.project-info .subgame-panel *{
+  font-family:var(--gem-display-font);
+  font-weight:400;
+}
