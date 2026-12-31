@@ -65,3 +65,23 @@ footer{background:#080f14;border-top-color:rgba(152,190,184,.2)}
 .parallax{translate:0 var(--parallax-y,0)}
 .mascot-plaque.parallax{transform:rotate(2deg)}
 @media(prefers-reduced-motion:reduce){.parallax{translate:none!important}}
+
+/* === MULTI-PLANE CAVE: entrance depth stack === */
+.hero{isolation:isolate;background:#081117}
+.hero-backdrop{z-index:-3!important;background-image:radial-gradient(ellipse at 50% 48%,rgba(41,91,91,.2),transparent 48%),url('/assets/cave-abyss.svg')!important;background-size:cover!important;background-position:center!important;filter:saturate(.88) contrast(1.08)}
+.cave-layer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;pointer-events:none;user-select:none}
+.cave-layer-distant{z-index:0;opacity:.78;filter:saturate(.8) brightness(.8);transform-origin:center}
+.cave-layer-walls{z-index:1;opacity:.94;filter:contrast(1.04) saturate(.86);transform-origin:center}
+.cave-layer-foreground{z-index:2;opacity:.98;object-position:center bottom;filter:brightness(.88) saturate(.9);transform-origin:center}
+.hero-rock{z-index:3!important;opacity:.48;pointer-events:none}
+.hero:after{z-index:4!important;background:linear-gradient(90deg,rgba(5,11,16,.58),transparent 68%),linear-gradient(0deg,rgba(4,10,14,.56),transparent 25%),radial-gradient(ellipse at 52% 48%,transparent 24%,rgba(4,10,14,.18) 88%)!important}
+.hero-content{position:relative;z-index:6}
+.mascot-plaque{z-index:7}
+.descend{z-index:7}
+.cave-haze{position:absolute;z-index:5;inset:35% -10% 0;pointer-events:none;background:linear-gradient(180deg,transparent,rgba(75,157,145,.055) 55%,rgba(5,15,20,.24));mix-blend-mode:screen;opacity:.8}
+.cave-layer-distant.parallax{--parallax-y:0px}
+.cave-layer-walls.parallax{--parallax-y:0px}
+.cave-layer-foreground.parallax{--parallax-y:0px}
+@media(max-width:850px){.cave-layer-distant{opacity:.62}.cave-layer-walls{opacity:.88}.cave-layer-foreground{opacity:.94}}
+@media(max-width:560px){.cave-layer{object-position:58% center}.cave-layer-foreground{object-position:58% bottom}.hero-rock{opacity:.28}}
+@media(prefers-reduced-motion:reduce){.cave-layer{translate:none!important}}
