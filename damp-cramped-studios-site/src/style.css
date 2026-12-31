@@ -340,3 +340,104 @@ footer a:hover{color:#a9b99a}
 .gem-amethyst{color:#9278a9}
 .gem-ruby{color:#a46e61}
 @media(prefers-reduced-motion:reduce){.eye-orbit{animation:none!important}}
+
+
+/* =========================================================
+   CAVE ARCHITECTURE — every section is a chamber, not a card
+   ========================================================= */
+:root{
+ --abyss:#111312;--slate:#292b28;--stone:#55534b;--stone-light:#969187;
+ --earth:#76543d;--earth-deep:#493629;--cream:#e8e1d2;--muted:#aaa397;
+ --line:rgba(190,179,157,.2);--cyan:#83c8b8;--green:#668c69;
+ --violet:#9278a9;--sapphire:#607e9b;--ruby:#9a6258;
+}
+body{background:#111312;color:var(--cream)}
+.ambient{opacity:.025!important}
+.topbar{background:rgba(17,19,18,.94);border-bottom-color:rgba(190,179,157,.22)}
+.main-nav{color:#d0c8b9}
+.main-nav a:hover,.main-nav a[aria-current="location"],.text-link:hover,.card-link:hover{color:#9eb28b}
+.compass-button{background:#302f29;border-color:#777060}
+.cave-map{background:#292923;border-color:#776d5b}
+.hero{background:#111312}
+.hero:before{background:linear-gradient(180deg,rgba(17,19,18,.12),rgba(17,19,18,.2) 65%,#111312)}
+.hero:after{background:linear-gradient(90deg,rgba(12,13,11,.52),transparent 78%),linear-gradient(0deg,rgba(12,13,11,.5),transparent 30%)}
+.hero h1 span{color:#aaa397}
+.hero-copy{color:#d0c9bb}
+.eyebrow,.project-kicker{color:#a8b995}
+.button-primary{background:linear-gradient(135deg,#c7bda9,#8c8574);color:#191a16}
+.button-secondary{border-color:#8b806d}
+.text-link{border-color:#928671}
+.mascot-plaque{background:rgba(38,35,29,.9);border-color:#877b66}
+
+/* Interior sections now have rock walls, a vaulted roof, mineral seams,
+   embedded crystals and a floor. Text sits in the open chamber. */
+.cave-chamber{position:relative;isolation:isolate;overflow:hidden;max-width:none;margin:0;padding-left:clamp(24px,10vw,160px);padding-right:clamp(24px,10vw,160px);border-left:1px solid rgba(153,142,119,.22);border-right:1px solid rgba(153,142,119,.22);background:#211f1a}
+.chamber-architecture{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,#34332d 0%,#282822 24%,#1c1e19 65%,#29251e 100%)}
+.chamber-architecture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.52;filter:brightness(.78) saturate(.78) contrast(1.08)}
+.chamber-architecture:before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,rgba(20,20,17,.52),transparent 18%,transparent 82%,rgba(20,20,17,.52)),linear-gradient(180deg,rgba(13,14,12,.2),transparent 25%,transparent 76%,rgba(12,12,10,.58))}
+.chamber-architecture:after{content:"";position:absolute;z-index:2;left:4%;right:4%;top:-42%;height:80%;border:22px solid rgba(112,105,91,.22);border-bottom:0;border-radius:50% 50% 0 0;box-shadow:inset 0 16px 35px rgba(0,0,0,.16),0 10px 24px rgba(0,0,0,.15)}
+.chamber-side-glow{position:absolute;z-index:1;right:8%;top:35%;width:190px;height:250px;background:radial-gradient(ellipse,rgba(102,140,105,.12),transparent 68%);filter:blur(25px)}
+.cave-chamber>*:not(.chamber-architecture){position:relative;z-index:2}
+.cave-chamber .section-heading h2,.cave-chamber h2{color:#e8e1d2;text-shadow:0 3px 0 #4a463d,0 12px 30px #0009}
+.cave-chamber .section-heading h2 em,.cave-chamber h2 em{color:#a9b99a}
+.cave-chamber .intro-copy,.cave-chamber .section-lede{color:#c8c0b2}
+.cave-chamber .small-note{border-left-color:#8e9d76;color:#b3ac9e}
+.intro{grid-template-columns:1fr 1fr;gap:9vw;min-height:760px;border-top:0;border-bottom:0;background:transparent}
+.studio-principles{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.studio-principles article{padding:26px 24px;background:linear-gradient(145deg,rgba(73,68,57,.88),rgba(34,34,29,.9));border:1px solid rgba(169,157,132,.35);box-shadow:inset 0 1px rgba(255,255,255,.04),0 16px 35px rgba(0,0,0,.2)}
+.studio-principles article span{color:#a9b995}
+.studio-principles article h3{color:#e5ddcd}
+.studio-principles article p{color:#b9b1a3}
+.gallery{background:transparent;padding-top:145px;padding-bottom:155px;min-height:1050px}
+.gallery .project-card{background:linear-gradient(145deg,#454238,#292a24);border-color:#746b5a}
+.gallery .project-art{background:radial-gradient(ellipse at center,#615a4b,#292923 72%)}
+.gallery .eye-art{background:#292923}
+.gallery .eye-orbit{border-color:#91a985;box-shadow:0 0 20px #91a98533,inset 0 0 24px #91a98522}
+.gallery .eye-core{background:radial-gradient(circle at 35% 30%,#e9e2ce,#91a68b 42%,#303a31 76%);box-shadow:0 0 18px #91a98555}
+.gallery .project-art:before,.gallery .project-art:after{border-color:rgba(190,179,157,.2)}
+.gallery .project-info p{color:#c4bcad}
+.gallery .card-link{color:#e2dacb}
+.gallery .upcoming-card{background:linear-gradient(135deg,#484438,#292923);border-color:#6e6758}
+.gallery .upcoming-card:hover{border-color:#a28c69;box-shadow:0 10px 28px #0003}
+.gallery .upcoming-card p{color:#c2b9a9}
+.gallery .number{color:#b3a995}
+.gallery .crystal-icon{color:#a18ab2;text-shadow:0 0 10px #9278a933}
+.group-label h3{color:#d9d0bf}
+.gem-dot.cyan{background:#78966f;color:#78966f;box-shadow:0 0 9px #78966f44}
+.gem-dot.violet{background:#9278a9;color:#9278a9;box-shadow:0 0 9px #9278a944}
+.coming-label{color:#b49cbd}
+.workshop{padding-top:115px;padding-bottom:135px;background:transparent}
+.workshop-scene{min-height:490px;background:linear-gradient(100deg,rgba(42,39,31,.94),rgba(73,61,45,.8) 52%,rgba(36,34,28,.92)),url('/assets/chamber-architecture.svg') center/cover;border:1px solid #81745f;box-shadow:0 25px 65px #0005}
+.workshop-scene:before{background:linear-gradient(90deg,rgba(18,18,15,.32),transparent 75%),repeating-linear-gradient(130deg,transparent 0 110px,rgba(206,194,166,.04) 111px 113px,transparent 114px 180px)}
+.workshop-light{background:#a18d68;opacity:.09}
+.workshop-copy>p:not(.eyebrow){color:#d0c6b5}
+.workshop-bear{filter:drop-shadow(0 12px 24px #0009)}
+.passage-chamber{min-height:650px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:transparent}
+.passage-chamber:after{content:"";position:absolute;z-index:0;left:50%;top:18%;width:min(46vw,620px);height:90%;transform:translateX(-50%);border:18px solid rgba(129,119,99,.24);border-bottom:0;border-radius:50% 50% 0 0;box-shadow:inset 0 0 60px rgba(0,0,0,.18),0 0 35px rgba(0,0,0,.18);pointer-events:none}
+.passage-chamber>*:not(.chamber-architecture){z-index:2}
+.contact-note{padding:16px 22px;border:1px solid rgba(190,179,157,.25);background:rgba(38,35,29,.76);color:#c4bcad!important}
+footer{background:#171815;border-top-color:rgba(190,179,157,.25);color:#aaa397}
+.footer-brand{color:#e0d8c8}
+footer a:hover{color:#a9b99a}
+
+/* Chamber thresholds visually connect the sections instead of floating panels. */
+.cave-chamber:before{content:"";position:absolute;z-index:1;top:0;left:0;right:0;height:42px;background:linear-gradient(180deg,rgba(9,10,8,.5),transparent);border-top:1px solid rgba(170,158,132,.18);pointer-events:none}
+.cave-chamber:after{pointer-events:none}
+@media(max-width:850px){
+ .cave-chamber{padding-left:24px;padding-right:24px}
+ .intro{grid-template-columns:1fr;gap:24px;min-height:0}
+ .studio-principles{grid-template-columns:1fr}
+ .gallery{min-height:0}
+ .chamber-architecture img{object-position:center}
+ .chamber-architecture:after{left:-12%;right:-12%;top:-28%;height:60%;border-width:14px}
+ .passage-chamber:after{width:78vw;border-width:12px}
+}
+@media(max-width:560px){
+ .cave-chamber{padding-top:100px;padding-bottom:100px}
+ .studio-principles article{padding:20px}
+ .workshop-scene{min-height:560px}
+ .workshop-bear{width:42%;right:2%;bottom:-12px;opacity:.7}
+}
+@media(prefers-reduced-motion:reduce){
+ .chamber-architecture,.chamber-architecture img{scroll-behavior:auto}
+}
