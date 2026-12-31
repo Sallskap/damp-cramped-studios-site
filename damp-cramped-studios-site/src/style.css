@@ -909,3 +909,41 @@ main:after{right:0;background:linear-gradient(270deg,#11191e 0%,rgba(49,59,61,.8
   font-weight:400;
   letter-spacing:-.015em;
 }
+
+
+/* Material typography applies to every text element on each physical panel. */
+.stone-modal *,
+.modal--stone *,
+.cave-map *,
+.project-card .project-info *,
+.upcoming-card *,
+.studio-principles article *,
+.contact-note{
+  font-family:var(--stone-display-font);
+  font-weight:400;
+}
+.stone-modal,.modal--stone,.cave-map,
+.project-card .project-info,.upcoming-card,
+.studio-principles article,.contact-note{
+  line-height:1.55;
+}
+.stone-modal :is(p,li,a,small,span),
+.modal--stone :is(p,li,a,small,span),
+.cave-map :is(p,li,a,small,span),
+.project-card .project-info :is(p,li,a,small,span),
+.upcoming-card :is(p,li,a,small,span),
+.studio-principles article :is(p,li,a,small,span),
+.contact-note{
+  letter-spacing:.015em;
+}
+.gem-modal *,
+.gemstone-modal *,
+.modal--gemstone *,
+.project-info .subgame-panel *{
+  font-family:var(--gem-display-font);
+  font-weight:400;
+}
+.gem-modal,.gemstone-modal,.modal--gemstone,
+.project-info .subgame-panel{
+  line-height:1.5;
+}
