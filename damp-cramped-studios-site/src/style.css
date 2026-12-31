@@ -152,3 +152,10 @@ footer{min-height:90px}
 @media(max-width:850px){.hero{height:auto;min-height:850px}.cave-plane{object-position:58% center}.studio-principles{grid-template-columns:1fr}.workshop-bear{width:32%;right:2%}.intro{grid-template-columns:1fr}.main-nav{background:rgba(7,15,20,.98)}}
 @media(max-width:560px){.topbar{height:70px}.hero{min-height:790px;padding:130px 24px 235px}.hero h1{font-size:clamp(59px,16vw,86px)}.cave-plane{object-position:60% center}.cave-plane-ground{object-position:60% bottom}.mascot-plaque{width:135px;bottom:72px}.studio-principles{gap:9px}.studio-principles article{padding:17px}.project-art{height:235px}.project-info{padding:22px}.subgame-panel h4 span{display:block;margin-top:4px}.workshop-scene{min-height:560px}.workshop-bear{width:54%;right:-2%;bottom:-12px}.workshop-copy{max-width:90%}}
 @media(prefers-reduced-motion:reduce){.cave-plane{translate:none!important}.cave-mote{display:none!important}}
+
+
+/* Motion polish */
+.cave-plane{transform:translate(var(--camera-x,0px),var(--camera-y,0px));transition:transform .35s ease-out}
+.reveal-ready{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+.reveal-ready.is-visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.reveal-ready{opacity:1;transform:none;transition:none}.cave-plane{transform:none;transition:none}}
