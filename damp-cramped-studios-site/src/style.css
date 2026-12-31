@@ -797,3 +797,25 @@ main:after{right:0;background:linear-gradient(270deg,#11191e 0%,rgba(49,59,61,.8
 .hero{border-bottom:1px solid rgba(173,184,176,.13)}
 .intro,.gallery,.workshop,.contact{border-top:1px solid rgba(177,185,174,.12)}
 @media(prefers-reduced-motion:reduce){.parallax{transform:none!important}}
+
+/* Physical passage thresholds: the next chamber is visible through each rock arch. */
+.cave-threshold{
+ position:relative;z-index:3;height:clamp(145px,19vw,285px);margin:-1px 0;
+ overflow:hidden;isolation:isolate;pointer-events:none;
+ background:linear-gradient(180deg,#0c1419 0%,#181a15 16%,#0b100d 100%);
+ box-shadow:inset 0 22px 35px rgba(0,0,0,.38),inset 0 -24px 38px rgba(0,0,0,.5);
+}
+.cave-threshold img{
+ display:block;width:100%;height:100%;object-fit:cover;object-position:center 54%;
+ opacity:1;filter:brightness(.9) contrast(1.12) saturate(.78);
+}
+.cave-threshold:after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(180deg,rgba(10,15,13,.25),transparent 24%,transparent 68%,rgba(8,12,10,.45));
+}
+.cave-threshold+section{margin-top:0}
+@media(max-width:700px){
+ .cave-threshold{height:145px}
+ .cave-threshold img{width:160%;max-width:none;margin-left:-30%}
+}
+@media(prefers-reduced-motion:reduce){.cave-threshold img{transform:none!important}}
