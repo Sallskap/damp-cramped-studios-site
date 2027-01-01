@@ -22,26 +22,9 @@ map?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => 
   mapToggle?.setAttribute('aria-expanded', 'false');
 }));
 
-// Keep parallax transforms separate from each element's authored rotation.
-const parallax = document.querySelectorAll('.parallax');
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-let ticking = false;
-function moveScene() {
-  const y = window.scrollY;
-  parallax.forEach(el => {
-    const speed = Number(el.dataset.speed || 0);
-    el.style.setProperty('--parallax-y', `${y * speed}px`);
-  });
-  ticking = false;
-}
-if (!reducedMotion.matches) {
-  window.addEventListener('scroll', () => {
-    if (!ticking) {
-      window.requestAnimationFrame(moveScene);
-      ticking = true;
-    }
-  }, { passive: true });
-}
+import { createCaveEnvironment } from './cave-engine.js';
+
+const caveEnvironment = createCaveEnvironment();
 
 // A few quiet bioluminescent motes give the entrance a sense of scale.
 const hero = document.querySelector('.hero');
@@ -107,27 +90,6 @@ document.addEventListener('click', event => {
   map.hidden = true;
   mapToggle?.setAttribute('aria-expanded', 'false');
 });
-
-/* Subtle pointer-driven camera drift, disabled on touch and reduced-motion devices. */
-if (hero && !reducedMotion.matches && window.matchMedia('(pointer:fine)').matches) {
-  let pointerFrame = 0;
-  hero.addEventListener('pointermove', event => {
-    if (pointerFrame) return;
-    pointerFrame = window.requestAnimationFrame(() => {
-      const rect = hero.getBoundingClientRect();
-      const px = (event.clientX - rect.left) / rect.width - 0.5;
-      const py = (event.clientY - rect.top) / rect.height - 0.5;
-      hero.style.setProperty('--camera-x', (px * -8).toFixed(2) + 'px');
-      hero.style.setProperty('--camera-y', (py * -6).toFixed(2) + 'px');
-      pointerFrame = 0;
-    });
-  });
-  hero.addEventListener('pointerleave', () => {
-    hero.style.setProperty('--camera-x', '0px');
-    hero.style.setProperty('--camera-y', '0px');
-  });
-}
-
 
 /* Chamber atmosphere: sparse mineral motes drift through the deeper rooms. */
 if (!reducedMotion.matches) {
