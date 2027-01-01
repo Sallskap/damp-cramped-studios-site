@@ -1029,3 +1029,53 @@ footer,footer a,.button,.card-link{
   .cave-chamber>.chamber-mote{display:none!important;animation:none!important}
   .cave-chamber .chamber-architecture:after{opacity:.35}
 }
+
+
+/* Gemini cave artwork: preserve the individual transparent layers and shared 16:9 alignment. */
+.hero-backdrop{
+  background:
+    linear-gradient(180deg,rgba(8,12,11,.18),rgba(8,12,11,.38)),
+    url('/assets/deep-cavern-background.webp') center 48%/cover no-repeat,
+    #101512!important;
+}
+.hero .cave-art-layer{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  object-position:center;pointer-events:none;user-select:none;
+}
+.hero-cave-canopy{z-index:1;opacity:.88;filter:brightness(.78) saturate(.72)}
+.hero-cave-sides{z-index:2;opacity:.76;filter:brightness(.82) saturate(.76)}
+.hero-cave-arch{z-index:3;opacity:.66;filter:brightness(.72) saturate(.72)}
+.hero-cave-mist{z-index:4;opacity:.105;mix-blend-mode:screen;filter:saturate(.7)}
+.hero .cave-plane{z-index:2;opacity:.28;filter:brightness(.58) saturate(.55)}
+.hero .cave-plane-arches{z-index:1;opacity:.22}
+.hero .cave-plane-walls{z-index:2;opacity:.2}
+.hero .cave-plane-crystals{z-index:3;opacity:.22}
+.hero .cave-plane-ground{z-index:3;opacity:.24}
+.hero .cave-atmosphere{z-index:5;background:linear-gradient(90deg,rgba(5,9,8,.72),rgba(5,9,8,.2) 58%,rgba(5,9,8,.08)),linear-gradient(0deg,rgba(5,9,8,.62),transparent 42%),radial-gradient(ellipse at 56% 48%,transparent 18%,rgba(2,8,5,.24) 85%)}
+.hero .hero-content{z-index:7}
+.hero .mascot-plaque{z-index:8}
+.hero .descend{z-index:9}
+.hero .cave-mote{z-index:6}
+.chamber-architecture .chamber-art-layer{
+  z-index:1;opacity:.62;filter:brightness(.76) contrast(1.06) saturate(.82);
+  mix-blend-mode:normal;object-fit:cover;
+}
+.gallery-chamber .chamber-architecture .crystal-chamber-art{
+  opacity:.76;filter:brightness(.78) contrast(1.08) saturate(.88);
+}
+.workshop-chamber .chamber-architecture .organic-chamber-art{
+  opacity:.48;filter:brightness(.78) saturate(.7);
+}
+.passage-chamber .chamber-architecture .passage-chamber-art{
+  opacity:.34;filter:brightness(.58) saturate(.55);
+}
+@media(max-width:700px){
+  .hero .cave-art-layer{object-fit:cover}
+  .hero-cave-arch{opacity:.48}
+  .hero-cave-mist{opacity:.07}
+  .chamber-architecture .chamber-art-layer{opacity:.42}
+  .gallery-chamber .chamber-architecture .crystal-chamber-art{opacity:.58}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero .cave-art-layer{transform:none!important}
+}
