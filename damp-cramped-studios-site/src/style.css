@@ -1443,3 +1443,58 @@ footer,footer a,.button,.card-link{
   .hero .cave-plane{opacity:.055}
   .hero .cave-plane-crystals,.hero .cave-plane-ground{opacity:.075}
 }
+
+
+/* === Living cave composition: organic roots, mineral accents and waterline === */
+/* The Underground is framed asymmetrically so its copy sits in a readable cavern pocket. */
+.intro .chamber-architecture{overflow:hidden}
+.intro .prop-waterfall{left:auto;right:2.5%;top:17%;height:clamp(190px,31vw,340px);max-height:52%;opacity:.22;transform:scaleX(.78);transform-origin:top right}
+.intro .prop-water-caustics{height:25%;bottom:0;opacity:.16;object-position:center bottom}
+.intro .prop-mist{height:23%;bottom:0;opacity:.12}
+.intro .prop-mushrooms{left:2%;bottom:1%;transform:scaleX(1.18) rotate(-3deg);transform-origin:bottom left}
+.intro .prop-rock{right:2%;bottom:0;transform:scaleX(.82) rotate(4deg);transform-origin:bottom right}
+.intro .prop-roots{right:3%;top:0;transform:scaleX(1.34) scaleY(.78) rotate(-5deg);transform-origin:top right;opacity:.3}
+.intro .prop-roots-alt{position:absolute;width:clamp(95px,12vw,170px);height:auto;max-height:40%;left:2%;top:0;object-fit:contain;opacity:.18;transform:scaleX(-1.22) scaleY(.82) rotate(8deg);transform-origin:top left}
+.intro .prop-mushrooms-alt{position:absolute;width:clamp(65px,8vw,112px);height:auto;max-height:25%;right:18%;bottom:1%;object-fit:contain;opacity:.28;transform:scaleX(-.78) rotate(7deg);transform-origin:bottom center}
+
+/* Gallery deposits vary in silhouette and lean into the rock instead of forming a row. */
+.gallery-chamber .prop-emerald{transform:scaleX(.86) rotate(-5deg);transform-origin:bottom left}
+.gallery-chamber .prop-amethyst{transform:scaleX(1.18) scaleY(.86) rotate(5deg);transform-origin:top right}
+.gallery-chamber .prop-ruby{transform:scaleX(.76) scaleY(1.12) rotate(-8deg)}
+.gallery-chamber .prop-quartz{transform:scaleX(1.12) scaleY(.82) rotate(6deg)}
+.gallery-chamber .prop-geode{transform:scaleX(-.9) rotate(7deg)}
+.gallery-chamber .prop-spores{transform:scaleX(1.2) scaleY(.8);opacity:.22}
+.gallery-chamber .prop-amethyst-alt{position:absolute;width:clamp(70px,9vw,125px);height:auto;max-height:28%;left:18%;bottom:0;object-fit:contain;opacity:.25;transform:scaleX(-.82) rotate(-8deg);transform-origin:bottom center}
+
+/* Workshop props should read as a lived-in place, not a line of floating stickers. */
+.workshop-chamber .prop-workbench{transform:scaleX(1.12) rotate(-2deg);transform-origin:bottom right}
+.workshop-chamber .prop-shelves{transform:scaleX(.86) rotate(2deg);transform-origin:top right}
+.workshop-chamber .prop-tools{transform:scaleX(-1.12) rotate(-7deg);transform-origin:bottom left}
+.workshop-chamber .prop-notes{transform:scaleX(.88) rotate(5deg);transform-origin:top right}
+.workshop-chamber .prop-lantern{transform:scale(.9) rotate(-6deg);transform-origin:top left}
+
+/* The Passage roots form an uneven canopy; duplicated artwork is flipped and stretched. */
+.passage-chamber .prop-passage-roots{transform:scaleX(1.18) scaleY(.84) rotate(-4deg);transform-origin:top left}
+.passage-chamber .prop-passage-roots-alt{position:absolute;width:clamp(100px,15vw,205px);height:auto;max-height:38%;right:0;top:0;object-fit:contain;opacity:.2;transform:scaleX(-1.28) scaleY(.78) rotate(7deg);transform-origin:top right}
+.passage-chamber .prop-passage-mist{height:24%;opacity:.12}
+
+/* Rework the entrance foreground into a visible shallow pool with soft rock banks. */
+.hero .cave-plane-ground{
+  z-index:5!important;
+  opacity:.82!important;
+  object-fit:cover;
+  object-position:center bottom;
+  filter:brightness(.82) saturate(.82) contrast(1.02);
+  transform-origin:center bottom;
+}
+.hero:after{background:linear-gradient(90deg,rgba(5,11,16,.52),transparent 68%),linear-gradient(0deg,rgba(4,10,14,.42),transparent 22%),radial-gradient(ellipse at 52% 48%,transparent 24%,rgba(4,10,14,.16) 88%)!important}
+.hero .cave-plane-ground:after{content:none}
+@media(max-width:700px){
+  .intro .prop-waterfall{right:0;left:auto;top:19%;height:clamp(145px,44vw,210px);max-height:38%;opacity:.14}
+  .intro .prop-roots-alt{width:clamp(70px,22vw,95px);opacity:.13}
+  .intro .prop-mushrooms-alt{width:clamp(48px,15vw,68px);opacity:.2}
+  .gallery-chamber .prop-amethyst-alt{width:clamp(55px,17vw,78px);opacity:.18}
+  .workshop-chamber .prop-workbench{transform:scaleX(1.05) rotate(-2deg)}
+  .passage-chamber .prop-passage-roots-alt{width:clamp(72px,23vw,100px);opacity:.14}
+  .hero .cave-plane-ground{opacity:.68!important;object-position:center bottom}
+}
