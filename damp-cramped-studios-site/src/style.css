@@ -1498,3 +1498,32 @@ footer,footer a,.button,.card-link{
   .passage-chamber .prop-passage-roots-alt{width:clamp(72px,23vw,100px);opacity:.14}
   .hero .cave-plane-ground{opacity:.68!important;object-position:center bottom}
 }
+
+
+/* === Screenshot-led composition repair: Underground and Entrance waterline === */
+.intro .chamber-architecture .prop-roots,
+.intro .chamber-architecture .prop-roots-alt{
+  width:clamp(105px,13vw,185px)!important;height:auto!important;max-height:36%!important;
+  object-fit:contain!important;
+  -webkit-mask-image:radial-gradient(ellipse 78% 72% at 50% 46%,#000 28%,rgba(0,0,0,.82) 58%,transparent 100%);
+  mask-image:radial-gradient(ellipse 78% 72% at 50% 46%,#000 28%,rgba(0,0,0,.82) 58%,transparent 100%);
+  filter:drop-shadow(0 8px 12px rgba(0,0,0,.3))!important;
+}
+.intro .chamber-architecture .prop-roots{right:1%!important;left:auto!important;top:0!important;opacity:.24!important;transform:scaleX(1.2) scaleY(.84) rotate(-5deg)!important;transform-origin:top right}
+.intro .chamber-architecture .prop-roots-alt{left:0!important;right:auto!important;top:2%!important;opacity:.22!important;transform:scaleX(-1.12) scaleY(.82) rotate(7deg)!important;transform-origin:top left}
+.intro .chamber-architecture .prop-mushrooms-alt{width:clamp(60px,8vw,110px)!important;height:auto!important;right:17%!important;bottom:0!important;opacity:.3!important}
+.intro .chamber-architecture .chamber-art-layer{opacity:.18!important;filter:brightness(.58) saturate(.55)!important}
+.intro .chamber-architecture>img:first-child{opacity:.72!important;filter:brightness(.7) saturate(.68) contrast(1.02)!important}
+.intro .prop-waterfall{width:clamp(105px,14vw,195px)!important;height:clamp(210px,32vw,360px)!important;max-height:48%!important;right:4%!important;left:auto!important;top:17%!important;object-fit:fill!important;opacity:.24!important;transform:scaleX(1.32)!important;transform-origin:top right!important}
+.intro .prop-water-caustics{height:29%!important;max-height:29%!important;opacity:.14!important;object-position:center bottom}
+.intro .prop-mist{height:25%!important;max-height:25%!important;opacity:.1!important}
+@media(max-width:700px){
+ .intro .chamber-architecture .prop-roots,.intro .chamber-architecture .prop-roots-alt{width:clamp(72px,23vw,112px)!important;max-height:26%!important;opacity:.16!important}
+ .intro .chamber-architecture .prop-roots{right:0!important;top:0!important}
+ .intro .chamber-architecture .prop-roots-alt{left:0!important;top:3%!important}
+ .intro .chamber-architecture .chamber-art-layer{opacity:.12!important}
+ .intro .prop-waterfall{width:clamp(78px,23vw,112px)!important;height:34%!important;max-height:34%!important;right:1%!important;top:20%!important;opacity:.14!important}
+ .intro .prop-water-caustics,.intro .prop-mist{height:20%!important;max-height:20%!important;opacity:.06!important}
+}
+.hero .cave-plane-ground{top:auto!important;bottom:0!important;width:100%!important;height:68%!important;object-fit:fill!important;object-position:center bottom!important;opacity:.88!important;filter:brightness(.88) saturate(.92) contrast(1.04)!important}
+@media(max-width:700px){.hero .cave-plane-ground{height:54%!important;opacity:.68!important}}
