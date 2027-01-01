@@ -155,7 +155,7 @@ footer{min-height:90px}
 
 
 /* Motion polish */
-.cave-plane{transform:translate(var(--camera-x,0px),var(--camera-y,0px));transition:transform .35s ease-out}
+.cave-plane{transition:filter .35s ease-out}
 .reveal-ready{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
 .reveal-ready.is-visible{opacity:1;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){.reveal-ready{opacity:1;transform:none;transition:none}.cave-plane{transform:none;transition:none}}
