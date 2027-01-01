@@ -44,7 +44,11 @@ try {
         element.scrollIntoView({ block: 'center', behavior: 'instant' });
         await pause(100);
         const deadline = Date.now() + 2500;
-        while (!element.classList.contains('is-visible') && Date.now() < deadline) await pause(50);
+        while (Date.now() < deadline) {
+          const currentStyle = getComputedStyle(element);
+          if (element.classList.contains('is-visible') && Number(currentStyle.opacity) >= 0.99 && currentStyle.visibility === 'visible') break;
+          await pause(50);
+        }
         const style = getComputedStyle(element);
         const rect = element.getBoundingClientRect();
         checks.push({
