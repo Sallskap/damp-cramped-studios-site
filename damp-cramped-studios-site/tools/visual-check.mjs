@@ -35,17 +35,31 @@ try {
     page.on('pageerror', error => errors.push('JavaScript: ' + error.message));
     page.on('console', message => { if (message.type() === 'error') errors.push('Console: ' + message.text()); });
     const response = await page.goto(baseURL, { waitUntil: 'networkidle', timeout: 60000 });
-    // Scroll through the document to trigger IntersectionObserver-based reveals and lazy loading.
-    await page.evaluate(async () => {
+    // Scroll each reveal target into view and verify the animation actually completes.
+    const revealChecks = await page.evaluate(async () => {
       const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
-      const step = Math.max(300, Math.floor(window.innerHeight * 0.7));
-      for (let y = 0; y < document.documentElement.scrollHeight; y += step) {
-        window.scrollTo(0, y);
-        await pause(120);
+      const targets = [...document.querySelectorAll('.studio-principles article, .project-card, .upcoming-card, .workshop-scene, .contact')];
+      const checks = [];
+      for (const element of targets) {
+        element.scrollIntoView({ block: 'center', behavior: 'instant' });
+        await pause(100);
+        const deadline = Date.now() + 2500;
+        while (!element.classList.contains('is-visible') && Date.now() < deadline) await pause(50);
+        const style = getComputedStyle(element);
+        const rect = element.getBoundingClientRect();
+        checks.push({
+          element: element.className || element.tagName.toLowerCase(),
+          revealed: element.classList.contains('is-visible'),
+          opacity: Number(style.opacity),
+          visibility: style.visibility,
+          width: Math.round(rect.width),
+          height: Math.round(rect.height)
+        });
       }
-      window.scrollTo(0, 0);
-      await pause(500);
+      return checks;
     });
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.waitForTimeout(500);
     await page.screenshot({ path: `${outputDir}/${viewport.name}.png`, fullPage: true, animations: 'disabled' });
     const pageData = await page.evaluate(() => ({
       title: document.title,
@@ -59,7 +73,9 @@ try {
     if (!response?.ok()) issues.push('HTTP status: ' + response?.status());
     if (pageData.pageWidth > pageData.viewportWidth + 1) issues.push('Horizontal overflow: page is wider than viewport');
     if (pageData.brokenImages.length) issues.push('Broken images: ' + pageData.brokenImages.join(', '));
-    report.pages.push({ viewport: viewport.name, ...pageData, issues });
+    const failedReveals = revealChecks.filter(check => !check.revealed || check.opacity < 0.95 || check.visibility !== 'visible' || check.width === 0 || check.height === 0);
+    if (failedReveals.length) issues.push('Hidden or unrevealed content: ' + failedReveals.map(check => check.element).join(', '));
+    report.pages.push({ viewport: viewport.name, ...pageData, revealChecks, issues });
     report.failures.push(...issues.map(issue => viewport.name + ': ' + issue));
     await page.close();
   }
