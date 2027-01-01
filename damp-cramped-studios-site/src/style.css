@@ -1394,3 +1394,52 @@ footer,footer a,.button,.card-link{
   .passage-chamber .prop-passage-mist{height:20%;max-height:20%;opacity:.05}
   .passage-chamber .prop-passage-particles{opacity:.04}
 }
+
+
+/* === Visual calibration 02: quieter entrance layers and compact thresholds === */
+/* The four thresholds are navigation beats, so keep the arch artwork as a small landmark. */
+.cave-threshold{
+  height:clamp(58px,6vw,86px);
+  display:grid;
+  place-items:center;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(104,133,113,.14),transparent 68%),
+    linear-gradient(180deg,#0b1210 0%,#111813 48%,#0a110f 100%);
+}
+.cave-threshold img{
+  display:block;
+  width:clamp(220px,34vw,460px);
+  height:100%;
+  max-width:90%;
+  object-fit:contain;
+  object-position:center;
+  opacity:.48;
+  filter:brightness(.68) contrast(1.08) saturate(.56);
+}
+.cave-threshold:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:linear-gradient(90deg,#0a110f 0%,transparent 22%,transparent 78%,#0a110f 100%);
+}
+.hero .cave-cave-art-layer{pointer-events:none}
+.hero-cave-canopy{opacity:.68}
+.hero-cave-sides{opacity:.58}
+.hero-cave-arch{opacity:.42}
+.hero-cave-mist{opacity:.08}
+.hero .cave-plane{opacity:.08;filter:brightness(.5) saturate(.4)}
+.hero .cave-plane-arches{opacity:.055}
+.hero .cave-plane-walls{opacity:.075}
+.hero .cave-plane-crystals{opacity:.11}
+.hero .cave-plane-ground{opacity:.12}
+@media(max-width:700px){
+  .cave-threshold{height:52px}
+  .cave-threshold img{width:min(76vw,300px);max-width:88%;opacity:.42}
+  .hero-cave-canopy{opacity:.54}
+  .hero-cave-sides{opacity:.48}
+  .hero-cave-arch{opacity:.32}
+  .hero .cave-plane{opacity:.055}
+  .hero .cave-plane-crystals,.hero .cave-plane-ground{opacity:.075}
+}
