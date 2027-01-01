@@ -1079,3 +1079,26 @@ footer,footer a,.button,.card-link{
 @media(prefers-reduced-motion:reduce){
   .hero .cave-art-layer{transform:none!important}
 }
+
+
+/* Upcoming projects: give nested games their own readable stone inset. */
+.upcoming-card{align-items:flex-start;min-height:0}
+.upcoming-card .upcoming-copy{flex:1;min-width:0}
+.upcoming-card .crystal-icon{align-self:center;flex:none}
+.upcoming-subgame{
+  margin-top:15px;padding:13px 15px 12px;
+  border:1px solid rgba(164,143,193,.32);
+  border-left:3px solid rgba(151,126,190,.72);
+  background:linear-gradient(115deg,rgba(103,84,129,.16),rgba(10,16,19,.38));
+}
+.upcoming-subgame h5{
+  margin:6px 0 5px;color:#e0d8eb;
+  font-family:'Piedra','Barlow Condensed',serif;font-size:19px;font-weight:400;
+}
+.upcoming-subgame p{font-size:11px;line-height:1.65;color:#b3b0b2;margin:0}
+.upcoming-subgame .subgame-kicker{font-size:8px;letter-spacing:.19em;color:#c1addf;font-weight:700}
+@media(max-width:560px){
+  .upcoming-card{gap:12px;padding:17px}
+  .upcoming-subgame{padding:11px 12px}
+  .upcoming-card .number{font-size:21px}
+}
