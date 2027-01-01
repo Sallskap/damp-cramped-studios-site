@@ -27,6 +27,7 @@ try {
   browser = await chromium.launch({ headless: true });
   for (const viewport of [
     { name: 'desktop', width: 1440, height: 1000 },
+    { name: 'tablet', width: 820, height: 1180 },
     { name: 'mobile', width: 390, height: 844 }
   ]) {
     const page = await browser.newPage({ viewport: { width: viewport.width, height: viewport.height }, deviceScaleFactor: 1 });
