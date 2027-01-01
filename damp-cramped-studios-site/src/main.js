@@ -25,6 +25,7 @@ map?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => 
 import { createCaveEnvironment } from './cave-engine.js';
 
 const caveEnvironment = createCaveEnvironment();
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 // A few quiet bioluminescent motes give the entrance a sense of scale.
 const hero = document.querySelector('.hero');
