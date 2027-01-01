@@ -35,6 +35,17 @@ try {
     page.on('pageerror', error => errors.push('JavaScript: ' + error.message));
     page.on('console', message => { if (message.type() === 'error') errors.push('Console: ' + message.text()); });
     const response = await page.goto(baseURL, { waitUntil: 'networkidle', timeout: 60000 });
+    // Scroll through the document to trigger IntersectionObserver-based reveals and lazy loading.
+    await page.evaluate(async () => {
+      const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+      const step = Math.max(300, Math.floor(window.innerHeight * 0.7));
+      for (let y = 0; y < document.documentElement.scrollHeight; y += step) {
+        window.scrollTo(0, y);
+        await pause(120);
+      }
+      window.scrollTo(0, 0);
+      await pause(500);
+    });
     await page.screenshot({ path: `${outputDir}/${viewport.name}.png`, fullPage: true, animations: 'disabled' });
     const pageData = await page.evaluate(() => ({
       title: document.title,
