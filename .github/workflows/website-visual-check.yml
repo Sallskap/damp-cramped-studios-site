@@ -19,9 +19,9 @@ jobs:
         working-directory: damp-cramped-studios-site
     steps:
       - name: Check out website
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: 22
       - name: Install website dependencies
@@ -36,7 +36,7 @@ jobs:
         run: node tools/visual-check.mjs
       - name: Upload visual report and screenshots
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: damp-cramped-website-visual-report
           path: damp-cramped-studios-site/visual-report/
