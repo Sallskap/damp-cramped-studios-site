@@ -1102,3 +1102,29 @@ footer,footer a,.button,.card-link{
   .upcoming-subgame{padding:11px 12px}
   .upcoming-card .number{font-size:21px}
 }
+
+
+/* Cave Environment Engine foundation: shared depth motion and interaction states. */
+.parallax{
+  translate:var(--camera-x,0px) calc(var(--parallax-y,0px) + var(--camera-y,0px));
+  will-change:translate;
+}
+[data-cave-engine="ready"]{--cave-scene-ready:1}
+[data-cave-interactive]{
+  cursor:pointer;
+  touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent;
+}
+[data-cave-interactive]:focus-visible{
+  outline:2px solid #c5b9e7;
+  outline-offset:5px;
+}
+[data-cave-interactive][aria-pressed="true"]{
+  filter:brightness(1.2) drop-shadow(0 0 12px currentColor);
+}
+@media(max-width:700px){
+  .parallax{will-change:auto}
+}
+@media(prefers-reduced-motion:reduce){
+  .parallax{translate:none!important;will-change:auto}
+}
