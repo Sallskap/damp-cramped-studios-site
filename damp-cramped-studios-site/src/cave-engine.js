@@ -97,9 +97,12 @@ export function createCaveEnvironment(root = document) {
   root.addEventListener('click', event => {
     const target = event.target.closest?.(interactiveSelector);
     if (!target || target.disabled) return;
+    const awake = target.getAttribute('aria-pressed') !== 'true';
+    target.setAttribute('aria-pressed', String(awake));
+    target.classList.toggle('is-awake', awake);
     target.dispatchEvent(new CustomEvent('cave:activate', {
       bubbles: true,
-      detail: { kind: target.dataset.caveInteractive, element: target }
+      detail: { kind: target.dataset.caveInteractive, active: awake, element: target }
     }));
   });
 
