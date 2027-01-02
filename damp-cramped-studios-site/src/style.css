@@ -1537,3 +1537,150 @@ footer,footer a,.button,.card-link{
 /* Keep the Underground's water in the distance only; remove foreground pool effects. */
 .intro .prop-water-caustics,.intro .prop-mist{display:none!important}
 .intro .cave-object-water{display:none!important}
+
+
+/* === Decoration composition pass: fully visible, anchored cave props === */
+.chamber-architecture .cave-prop{
+  object-fit:contain!important;
+  max-height:38%!important;
+  filter:drop-shadow(0 8px 14px rgba(0,0,0,.38))!important;
+}
+
+/* Underground: roots hang from the upper rock, flora and stone sit on the floor. */
+.intro .prop-mushrooms{
+  width:clamp(110px,14vw,190px)!important;
+  left:2.5%!important;right:auto!important;bottom:2%!important;
+  max-height:34%!important;opacity:.82!important;
+}
+.intro .prop-rock{
+  width:clamp(125px,15vw,205px)!important;
+  right:3%!important;left:auto!important;bottom:2%!important;
+  max-height:34%!important;opacity:.62!important;
+}
+.intro .prop-roots{
+  width:clamp(105px,12vw,165px)!important;
+  right:2.5%!important;left:auto!important;top:3%!important;
+  max-height:30%!important;opacity:.3!important;
+}
+.intro .prop-roots-alt{
+  width:clamp(90px,10vw,140px)!important;
+  left:2%!important;right:auto!important;top:4%!important;
+  max-height:27%!important;opacity:.25!important;
+}
+.intro .prop-mushrooms-alt{
+  width:clamp(58px,7vw,92px)!important;
+  right:21%!important;left:auto!important;bottom:3%!important;
+  max-height:20%!important;opacity:.42!important;
+}
+.intro .prop-waterfall{
+  width:clamp(105px,12vw,165px)!important;
+  height:clamp(190px,27vw,300px)!important;
+  right:5%!important;left:auto!important;top:19%!important;
+  max-height:42%!important;object-fit:contain!important;
+  opacity:.27!important;transform:scaleX(1.08)!important;
+}
+
+/* Gem Galleries: deposits grow from the perimeter, leaving the title and cards readable. */
+.gallery-chamber .prop-emerald{
+  width:clamp(105px,12vw,165px)!important;
+  left:2%!important;right:auto!important;bottom:3%!important;top:auto!important;
+  max-height:30%!important;opacity:.68!important;
+}
+.gallery-chamber .prop-amethyst{
+  width:clamp(110px,13vw,175px)!important;
+  right:2%!important;left:auto!important;top:4%!important;bottom:auto!important;
+  max-height:30%!important;opacity:.68!important;
+}
+.gallery-chamber .prop-amethyst-alt{
+  width:clamp(75px,8vw,110px)!important;
+  left:20%!important;right:auto!important;bottom:3%!important;top:auto!important;
+  max-height:22%!important;opacity:.42!important;
+}
+.gallery-chamber .prop-ruby{
+  width:clamp(85px,10vw,135px)!important;
+  right:22%!important;left:auto!important;top:8%!important;
+  max-height:24%!important;opacity:.48!important;
+}
+.gallery-chamber .prop-quartz{
+  width:clamp(95px,11vw,145px)!important;
+  right:3%!important;left:auto!important;bottom:4%!important;top:auto!important;
+  max-height:26%!important;opacity:.48!important;
+}
+.gallery-chamber .prop-geode{
+  width:clamp(85px,10vw,130px)!important;
+  left:3%!important;right:auto!important;top:22%!important;
+  max-height:24%!important;opacity:.45!important;
+}
+.gallery-chamber .prop-spores{
+  width:clamp(125px,15vw,200px)!important;
+  right:3%!important;left:auto!important;bottom:12%!important;top:auto!important;
+  max-height:25%!important;opacity:.22!important;
+}
+
+/* Workshop: a usable work area, with tools and storage tucked against the walls. */
+.workshop-chamber .prop-workbench{
+  width:clamp(190px,22vw,290px)!important;
+  left:2%!important;right:auto!important;bottom:2%!important;top:auto!important;
+  max-height:38%!important;opacity:.58!important;
+}
+.workshop-chamber .prop-shelves{
+  width:clamp(120px,14vw,185px)!important;
+  right:2%!important;left:auto!important;top:4%!important;
+  max-height:42%!important;opacity:.42!important;
+}
+.workshop-chamber .prop-lantern{
+  width:clamp(60px,7vw,90px)!important;
+  left:20%!important;right:auto!important;top:5%!important;
+  max-height:20%!important;opacity:.7!important;
+}
+.workshop-chamber .prop-tools{
+  width:clamp(105px,12vw,155px)!important;
+  right:20%!important;left:auto!important;bottom:3%!important;top:auto!important;
+  max-height:24%!important;opacity:.48!important;
+}
+.workshop-chamber .prop-notes{
+  width:clamp(95px,11vw,140px)!important;
+  right:20%!important;left:auto!important;top:5%!important;
+  max-height:24%!important;opacity:.42!important;
+}
+
+/* Passage: roots frame the tunnel opening without being cut off at the roofline. */
+.passage-chamber .prop-passage-roots{
+  width:clamp(145px,17vw,220px)!important;
+  left:2%!important;right:auto!important;top:3%!important;
+  max-height:32%!important;opacity:.38!important;
+}
+.passage-chamber .prop-passage-roots-alt{
+  width:clamp(120px,14vw,180px)!important;
+  right:2%!important;left:auto!important;top:4%!important;
+  max-height:30%!important;opacity:.3!important;
+}
+.passage-chamber .prop-passage-particles{
+  opacity:.045!important;
+}
+.passage-chamber .prop-passage-mist{
+  opacity:.045!important;
+}
+
+@media(max-width:700px){
+  .intro .prop-mushrooms{width:clamp(80px,24vw,112px)!important;left:2%!important;bottom:2%!important;opacity:.65!important}
+  .intro .prop-rock{width:clamp(88px,25vw,120px)!important;right:2%!important;bottom:2%!important;opacity:.48!important}
+  .intro .prop-roots{width:clamp(72px,20vw,98px)!important;right:2%!important;top:3%!important;opacity:.24!important}
+  .intro .prop-roots-alt{width:clamp(66px,18vw,88px)!important;left:2%!important;top:4%!important;opacity:.2!important}
+  .intro .prop-mushrooms-alt{width:clamp(48px,13vw,62px)!important;right:20%!important;bottom:3%!important;opacity:.32!important}
+  .intro .prop-waterfall{width:clamp(70px,18vw,90px)!important;height:30%!important;right:2%!important;left:auto!important;top:23%!important;max-height:30%!important;opacity:.16!important}
+  .gallery-chamber .prop-emerald{width:clamp(66px,19vw,84px)!important;left:2%!important;bottom:3%!important;opacity:.52!important}
+  .gallery-chamber .prop-amethyst{width:clamp(68px,19vw,86px)!important;right:2%!important;top:4%!important;opacity:.52!important}
+  .gallery-chamber .prop-amethyst-alt{width:clamp(50px,14vw,64px)!important;left:22%!important;bottom:3%!important;opacity:.32!important}
+  .gallery-chamber .prop-ruby{width:clamp(55px,16vw,72px)!important;right:23%!important;top:8%!important;opacity:.34!important}
+  .gallery-chamber .prop-quartz{width:clamp(60px,17vw,78px)!important;right:3%!important;bottom:4%!important;opacity:.34!important}
+  .gallery-chamber .prop-geode{width:clamp(54px,15vw,70px)!important;left:3%!important;top:23%!important;opacity:.3!important}
+  .gallery-chamber .prop-spores{width:clamp(78px,22vw,100px)!important;right:3%!important;bottom:12%!important;opacity:.14!important}
+  .workshop-chamber .prop-workbench{width:clamp(120px,36vw,160px)!important;left:1%!important;right:auto!important;bottom:2%!important;opacity:.42!important}
+  .workshop-chamber .prop-shelves{width:clamp(78px,23vw,100px)!important;right:2%!important;top:4%!important;opacity:.28!important}
+  .workshop-chamber .prop-lantern{width:clamp(42px,13vw,56px)!important;left:4%!important;top:3%!important;opacity:.44!important}
+  .workshop-chamber .prop-tools{width:clamp(62px,18vw,78px)!important;right:18%!important;bottom:3%!important;opacity:.3!important}
+  .workshop-chamber .prop-notes{width:clamp(58px,17vw,74px)!important;right:16%!important;top:5%!important;opacity:.28!important}
+  .passage-chamber .prop-passage-roots{width:clamp(82px,25vw,112px)!important;left:2%!important;top:3%!important;opacity:.26!important}
+  .passage-chamber .prop-passage-roots-alt{width:clamp(78px,23vw,104px)!important;right:2%!important;top:4%!important;opacity:.22!important}
+}
