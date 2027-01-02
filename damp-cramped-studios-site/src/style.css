@@ -1684,3 +1684,58 @@ footer,footer a,.button,.card-link{
   .passage-chamber .prop-passage-roots{width:clamp(82px,25vw,112px)!important;left:2%!important;top:3%!important;opacity:.26!important}
   .passage-chamber .prop-passage-roots-alt{width:clamp(78px,23vw,104px)!important;right:2%!important;top:4%!important;opacity:.22!important}
 }
+
+
+/* Props are independent transparent cut-outs, not full-chamber background plates. */
+.chamber-architecture img.cave-prop{
+  inset:auto!important;
+  width:auto;
+  height:auto!important;
+  max-width:34%!important;
+  max-height:38%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  z-index:3!important;
+  transform-origin:center bottom;
+}
+
+/* Keep each scene's focal props completely inside the chamber frame. */
+.intro .prop-mushrooms{width:clamp(110px,14vw,190px)!important;max-width:24%!important;left:2.5%!important;bottom:2%!important}
+.intro .prop-rock{width:clamp(125px,15vw,205px)!important;max-width:25%!important;right:3%!important;bottom:2%!important}
+.intro .prop-roots{width:clamp(105px,12vw,165px)!important;max-width:20%!important;right:2.5%!important;top:3%!important}
+.intro .prop-roots-alt{width:clamp(90px,10vw,140px)!important;max-width:18%!important;left:2%!important;top:4%!important}
+.intro .prop-mushrooms-alt{width:clamp(58px,7vw,92px)!important;max-width:12%!important;right:21%!important;bottom:3%!important}
+.intro .prop-waterfall{height:clamp(190px,27vw,300px)!important;width:auto!important;max-width:18%!important;right:5%!important;left:auto!important;top:19%!important;bottom:auto!important}
+
+.gallery-chamber .prop-emerald{left:2%!important;right:auto!important;bottom:3%!important;top:auto!important;max-width:22%!important}
+.gallery-chamber .prop-amethyst{right:2%!important;left:auto!important;top:4%!important;bottom:auto!important;max-width:22%!important}
+.gallery-chamber .prop-amethyst-alt{left:20%!important;right:auto!important;bottom:3%!important;top:auto!important;max-width:16%!important}
+.gallery-chamber .prop-ruby{right:22%!important;left:auto!important;top:8%!important;bottom:auto!important;max-width:17%!important}
+.gallery-chamber .prop-quartz{right:3%!important;left:auto!important;bottom:4%!important;top:auto!important;max-width:19%!important}
+.gallery-chamber .prop-geode{left:3%!important;right:auto!important;top:22%!important;bottom:auto!important;max-width:17%!important}
+.gallery-chamber .prop-spores{right:3%!important;left:auto!important;bottom:12%!important;top:auto!important;max-width:24%!important}
+
+.workshop-chamber .prop-workbench{left:2%!important;right:auto!important;bottom:2%!important;top:auto!important;max-width:38%!important;max-height:38%!important}
+.workshop-chamber .prop-shelves{right:2%!important;left:auto!important;top:4%!important;bottom:auto!important;max-width:24%!important;max-height:48%!important}
+.workshop-chamber .prop-lantern{left:20%!important;right:auto!important;top:5%!important;bottom:auto!important;max-width:13%!important}
+.workshop-chamber .prop-tools{right:20%!important;left:auto!important;bottom:3%!important;top:auto!important;max-width:20%!important}
+.workshop-chamber .prop-notes{right:20%!important;left:auto!important;top:5%!important;bottom:auto!important;max-width:18%!important}
+
+.passage-chamber .prop-passage-roots{left:2%!important;right:auto!important;top:3%!important;bottom:auto!important;max-width:24%!important;max-height:36%!important}
+.passage-chamber .prop-passage-roots-alt{right:2%!important;left:auto!important;top:4%!important;bottom:auto!important;max-width:22%!important;max-height:34%!important}
+
+@media(max-width:700px){
+  .chamber-architecture img.cave-prop{max-width:29%!important;max-height:28%!important}
+  .intro .prop-mushrooms{max-width:28%!important}
+  .intro .prop-rock{max-width:28%!important}
+  .intro .prop-roots,.intro .prop-roots-alt{max-width:23%!important}
+  .intro .prop-waterfall{max-width:20%!important;max-height:30%!important}
+  .gallery-chamber .prop-emerald,.gallery-chamber .prop-amethyst{max-width:25%!important}
+  .gallery-chamber .prop-amethyst-alt,.gallery-chamber .prop-ruby,.gallery-chamber .prop-quartz,.gallery-chamber .prop-geode{max-width:20%!important}
+  .gallery-chamber .prop-spores{max-width:25%!important}
+  .workshop-chamber .prop-workbench{max-width:42%!important;max-height:30%!important}
+  .workshop-chamber .prop-shelves{max-width:26%!important;max-height:32%!important}
+  .workshop-chamber .prop-lantern{max-width:16%!important}
+  .workshop-chamber .prop-tools,.workshop-chamber .prop-notes{max-width:23%!important}
+  .passage-chamber .prop-passage-roots,.passage-chamber .prop-passage-roots-alt{max-width:26%!important;max-height:24%!important}
+}
