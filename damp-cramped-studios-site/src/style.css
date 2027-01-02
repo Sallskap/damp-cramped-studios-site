@@ -1532,3 +1532,8 @@ footer,footer a,.button,.card-link{
 
 /* The Entrance is carried by its cave floor and side formations; no separate water overlay. */
 .hero .cave-plane-ground{display:none!important}
+
+
+/* Keep the Underground's water in the distance only; remove foreground pool effects. */
+.intro .prop-water-caustics,.intro .prop-mist{display:none!important}
+.intro .cave-object-water{display:none!important}
