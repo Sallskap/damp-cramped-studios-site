@@ -1527,3 +1527,36 @@ footer,footer a,.button,.card-link{
 }
 .hero .cave-plane-ground{top:auto!important;bottom:0!important;width:100%!important;height:68%!important;object-fit:fill!important;object-position:center bottom!important;opacity:.88!important;filter:brightness(.88) saturate(.92) contrast(1.04)!important}
 @media(max-width:700px){.hero .cave-plane-ground{height:54%!important;opacity:.68!important}}
+
+
+/* === Full-width entrance water foreground === */
+/* Stretch the complete foreground artwork from edge to edge instead of cropping it. */
+.hero .cave-plane-ground{
+  left:0!important;
+  right:0!important;
+  top:auto!important;
+  bottom:0!important;
+  width:100vw!important;
+  max-width:none!important;
+  height:clamp(300px,46vh,560px)!important;
+  object-fit:fill!important;
+  object-position:center bottom!important;
+  opacity:.9!important;
+  z-index:5!important;
+  filter:brightness(.86) saturate(.9) contrast(1.04)!important;
+}
+@media(max-width:850px){
+  .hero .cave-plane-ground{
+    width:100vw!important;
+    height:clamp(250px,38vh,430px)!important;
+    object-fit:fill!important;
+    object-position:center bottom!important;
+  }
+}
+@media(max-width:560px){
+  .hero .cave-plane-ground{
+    width:100vw!important;
+    height:clamp(220px,34vh,330px)!important;
+    opacity:.78!important;
+  }
+}
